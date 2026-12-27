@@ -4,8 +4,9 @@ I'm a Computer Science Engineering student passionate about building practical s
 
 ## 🌐 Socials:
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?logo=vercel&logoColor=white)](https://shindesiddhant.vercel.app/)
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:shindesiddhant415@gmail.com)
+🌍 **[Portfolio](https://shindesiddhant.vercel.app/)** |
+💼 **[LinkedIn](https://www.linkedin.com/in/siddhant-shinde-/)** |
+📧 **[Email](mailto:shindesiddhant415@gmail.com)**
 
 ## 🚀 Featured Projects
 
