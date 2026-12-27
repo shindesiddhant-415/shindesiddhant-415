@@ -1,0 +1,31 @@
+      - 'scripts/contributions.py'
+      - '.github/workflows/contributions.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: contribution-graphics
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - name: Generate three animated SVGs from public GitHub data
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PROFILE: ${{ github.repository_owner }}
+        run: python3 scripts/contributions.py
+      - name: Save changed graphics only
+        run: |
+          git add -- assets/contributions/skyline.svg assets/contributions/hunter.svg
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m "Refresh contribution graphics"
+            git push
+          fi
