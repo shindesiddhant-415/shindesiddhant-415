@@ -1,3 +1,11 @@
+name: Update contribution graphics
+
+on:
+  schedule:
+    - cron: '23 1 * * *'
+  workflow_dispatch:
+  push:
+    paths:
       - 'scripts/contributions.py'
       - '.github/workflows/contributions.yml'
 
@@ -13,14 +21,17 @@ jobs:
     if: github.ref_name == github.event.repository.default_branch
     runs-on: ubuntu-latest
     timeout-minutes: 5
+
     steps:
       - uses: actions/checkout@v7
-      - name: Generate three animated SVGs from public GitHub data
+
+      - name: Generate contribution graphics
         env:
           GH_TOKEN: ${{ github.token }}
           PROFILE: ${{ github.repository_owner }}
         run: python3 scripts/contributions.py
-      - name: Save changed graphics only
+
+      - name: Save updated graphics
         run: |
           git add -- assets/contributions/skyline.svg assets/contributions/hunter.svg
           if ! git diff --cached --quiet; then
