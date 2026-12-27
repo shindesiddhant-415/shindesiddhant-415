@@ -31,8 +31,6 @@ A student verification prototype for colleges. It uses sample records to flag du
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
 
----
-[![](https://komarev.com/ghpvc/?username=shindesiddhant-415&icon=0&color=1)](https://visitcount.itsvg.in)
 
 ## 🟩 GitHub Contributions
 
