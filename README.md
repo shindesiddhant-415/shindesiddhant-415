@@ -40,6 +40,5 @@ A student verification prototype for colleges. It uses sample records to flag du
 
 ![A hovering robot scans my GitHub contribution calendar and collects each active day's contributions](./assets/contributions/hunter.svg)
 
-![A robotic snake follows my active days across the GitHub contribution grid](./assets/contributions/serpent.svg)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
