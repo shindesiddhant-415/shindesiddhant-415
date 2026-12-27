@@ -1,0 +1,1416 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="461" viewBox="0 0 1120 461" role="img" aria-labelledby="title desc">
+<title id="title">Contribution hunter · @shindesiddhant-415</title>
+<desc id="desc">28 Dec 2025 – 27 Dec 2026. 284 contributions on 74 active days. A robot scans the weeks, collecting contributions from active days. Green squares are active days. Progress resets after each pass.</desc>
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#091628"/><stop offset=".6" stop-color="#050a17"/><stop offset="1" stop-color="#0b1024"/></linearGradient>
+<linearGradient id="stripe"><stop stop-color="#68a6ff"/><stop offset="1" stop-color="#68edf1"/></linearGradient>
+<linearGradient id="metal" x2=".3" y2="1"><stop stop-color="#f4fcff"/><stop offset=".5" stop-color="#9fbde7"/><stop offset="1" stop-color="#385683"/></linearGradient>
+<linearGradient id="beam" x2="0" y2="1"><stop stop-color="#68edf1" stop-opacity=".55"/><stop offset="1" stop-color="#68edf1" stop-opacity="0"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#68edf1" stop-opacity=".14"/><stop offset="1" stop-color="#68edf1" stop-opacity="0"/></radialGradient>
+<style>.still{display:none} @media(prefers-reduced-motion:reduce){.motion{display:none}.still{display:inline}}</style>
+</defs>
+<rect x="1" y="1" width="1118" height="459" rx="21" fill="url(#bg)" stroke="#253a55" />
+<ellipse cx="905" cy="130" rx="360" ry="175" fill="url(#halo)"/><g opacity=".54"><circle cx="709" cy="142" r="0.8" fill="#365270" stroke="none" stroke-width="1"/><circle cx="412" cy="127" r="1.15" fill="#365270" stroke="none" stroke-width="1"/><circle cx="290" cy="48" r="1.15" fill="#365270" stroke="none" stroke-width="1"/><circle cx="104" cy="250" r="0.55" fill="#365270" stroke="none" stroke-width="1"/><circle cx="458" cy="62" r="1.15" fill="#365270" stroke="none" stroke-width="1"/><circle cx="60" cy="148" r="0.55" fill="#365270" stroke="none" stroke-width="1"/><circle cx="149" cy="98" r="0.8" fill="#365270" stroke="none" stroke-width="1"/><circle cx="205" cy="390" r="0.8" fill="#365270" stroke="none" stroke-width="1"/><circle cx="921" cy="223" r="0.55" fill="#365270" stroke="none" stroke-width="1"/><circle cx="825" cy="181" r="1.15" fill="#365270" stroke="none" stroke-width="1"/><circle cx="857" cy="426" r="0.55" fill="#365270" stroke="none" stroke-width="1"/><circle cx="735" cy="229" r="1.15" fill="#365270" stroke="none" stroke-width="1"/><circle cx="962" cy="254" r="0.55" fill="#365270" stroke="none" stroke-width="1"/><circle cx="143" cy="168" r="1.15" fill="#365270" stroke="none" stroke-width="1"/><circle cx="85" cy="356" r="0.8" fill="#365270" stroke="none" stroke-width="1"/><circle cx="471" cy="391" r="0.8" fill="#365270" stroke="none" stroke-width="1"/><circle cx="578" cy="295" r="1.15" fill="#365270" stroke="none" stroke-width="1"/><circle cx="997" cy="270" r="1.15" fill="#365270" stroke="none" stroke-width="1"/><circle cx="468" cy="117" r="1.15" fill="#365270" stroke="none" stroke-width="1"/><circle cx="578" cy="425" r="0.55" fill="#365270" stroke="none" stroke-width="1"/><circle cx="601" cy="312" r="0.55" fill="#365270" stroke="none" stroke-width="1"/><circle cx="312" cy="152" r="0.55" fill="#365270" stroke="none" stroke-width="1"/><circle cx="1035" cy="432" r="1.15" fill="#365270" stroke="none" stroke-width="1"/><circle cx="451" cy="181" r="0.55" fill="#365270" stroke="none" stroke-width="1"/><circle cx="815" cy="405" r="0.55" fill="#365270" stroke="none" stroke-width="1"/><circle cx="792" cy="328" r="0.8" fill="#365270" stroke="none" stroke-width="1"/><circle cx="1099" cy="340" r="0.55" fill="#365270" stroke="none" stroke-width="1"/><circle cx="144" cy="132" r="0.55" fill="#365270" stroke="none" stroke-width="1"/><circle cx="943" cy="430" r="0.55" fill="#365270" stroke="none" stroke-width="1"/><circle cx="428" cy="80" r="0.55" fill="#365270" stroke="none" stroke-width="1"/><circle cx="485" cy="281" r="1.15" fill="#365270" stroke="none" stroke-width="1"/><circle cx="261" cy="44" r="1.15" fill="#365270" stroke="none" stroke-width="1"/><circle cx="818" cy="18" r="1.15" fill="#365270" stroke="none" stroke-width="1"/><circle cx="361" cy="90" r="0.8" fill="#365270" stroke="none" stroke-width="1"/><circle cx="406" cy="404" r="1.15" fill="#365270" stroke="none" stroke-width="1"/><circle cx="160" cy="110" r="1.15" fill="#365270" stroke="none" stroke-width="1"/><circle cx="963" cy="45" r="1.15" fill="#365270" stroke="none" stroke-width="1"/><circle cx="103" cy="195" r="1.15" fill="#365270" stroke="none" stroke-width="1"/><circle cx="227" cy="47" r="1.15" fill="#365270" stroke="none" stroke-width="1"/><circle cx="940" cy="427" r="0.8" fill="#365270" stroke="none" stroke-width="1"/><circle cx="19" cy="351" r="1.15" fill="#365270" stroke="none" stroke-width="1"/><circle cx="612" cy="235" r="0.55" fill="#365270" stroke="none" stroke-width="1"/><circle cx="357" cy="207" r="1.15" fill="#365270" stroke="none" stroke-width="1"/><circle cx="956" cy="424" r="0.8" fill="#365270" stroke="none" stroke-width="1"/><circle cx="163" cy="250" r="1.15" fill="#365270" stroke="none" stroke-width="1"/><circle cx="698" cy="401" r="0.8" fill="#365270" stroke="none" stroke-width="1"/><circle cx="117" cy="433" r="1.15" fill="#365270" stroke="none" stroke-width="1"/><circle cx="751" cy="180" r="0.55" fill="#365270" stroke="none" stroke-width="1"/><circle cx="262" cy="381" r="0.8" fill="#365270" stroke="none" stroke-width="1"/><circle cx="639" cy="302" r="0.55" fill="#365270" stroke="none" stroke-width="1"/><circle cx="698" cy="112" r="0.8" fill="#365270" stroke="none" stroke-width="1"/><circle cx="727" cy="81" r="1.15" fill="#365270" stroke="none" stroke-width="1"/><circle cx="917" cy="417" r="0.8" fill="#365270" stroke="none" stroke-width="1"/><circle cx="128" cy="314" r="0.8" fill="#365270" stroke="none" stroke-width="1"/><circle cx="505" cy="45" r="1.15" fill="#365270" stroke="none" stroke-width="1"/><circle cx="774" cy="73" r="0.8" fill="#365270" stroke="none" stroke-width="1"/><circle cx="977" cy="183" r="0.8" fill="#365270" stroke="none" stroke-width="1"/><circle cx="324" cy="269" r="0.55" fill="#365270" stroke="none" stroke-width="1"/><circle cx="605" cy="304" r="1.15" fill="#365270" stroke="none" stroke-width="1"/><circle cx="281" cy="48" r="0.55" fill="#365270" stroke="none" stroke-width="1"/><circle cx="350" cy="140" r="0.8" fill="#365270" stroke="none" stroke-width="1"/><circle cx="384" cy="357" r="0.55" fill="#365270" stroke="none" stroke-width="1"/><circle cx="730" cy="36" r="0.8" fill="#365270" stroke="none" stroke-width="1"/><circle cx="1067" cy="95" r="0.55" fill="#365270" stroke="none" stroke-width="1"/><circle cx="591" cy="200" r="1.15" fill="#365270" stroke="none" stroke-width="1"/><circle cx="917" cy="119" r="0.8" fill="#365270" stroke="none" stroke-width="1"/><circle cx="702" cy="294" r="0.8" fill="#365270" stroke="none" stroke-width="1"/><circle cx="173" cy="126" r="0.8" fill="#365270" stroke="none" stroke-width="1"/><circle cx="665" cy="388" r="1.15" fill="#365270" stroke="none" stroke-width="1"/><circle cx="907" cy="260" r="0.8" fill="#365270" stroke="none" stroke-width="1"/><circle cx="1094" cy="318" r="0.55" fill="#365270" stroke="none" stroke-width="1"/><circle cx="858" cy="417" r="1.15" fill="#365270" stroke="none" stroke-width="1"/><circle cx="616" cy="254" r="0.8" fill="#365270" stroke="none" stroke-width="1"/><circle cx="1048" cy="222" r="1.15" fill="#365270" stroke="none" stroke-width="1"/><circle cx="49" cy="423" r="0.8" fill="#365270" stroke="none" stroke-width="1"/><circle cx="41" cy="269" r="0.8" fill="#365270" stroke="none" stroke-width="1"/><circle cx="460" cy="144" r="1.15" fill="#365270" stroke="none" stroke-width="1"/><circle cx="655" cy="81" r="1.15" fill="#365270" stroke="none" stroke-width="1"/><circle cx="678" cy="263" r="0.8" fill="#365270" stroke="none" stroke-width="1"/><circle cx="301" cy="238" r="0.8" fill="#365270" stroke="none" stroke-width="1"/><circle cx="661" cy="114" r="1.15" fill="#365270" stroke="none" stroke-width="1"/><circle cx="506" cy="93" r="0.8" fill="#365270" stroke="none" stroke-width="1"/><circle cx="994" cy="355" r="0.55" fill="#365270" stroke="none" stroke-width="1"/><circle cx="148" cy="258" r="1.15" fill="#365270" stroke="none" stroke-width="1"/><circle cx="384" cy="113" r="0.55" fill="#365270" stroke="none" stroke-width="1"/><circle cx="553" cy="156" r="0.55" fill="#365270" stroke="none" stroke-width="1"/><circle cx="959" cy="47" r="0.8" fill="#365270" stroke="none" stroke-width="1"/><circle cx="855" cy="270" r="0.8" fill="#365270" stroke="none" stroke-width="1"/><circle cx="1013" cy="168" r="0.55" fill="#365270" stroke="none" stroke-width="1"/><circle cx="273" cy="350" r="0.55" fill="#365270" stroke="none" stroke-width="1"/><circle cx="491" cy="266" r="0.8" fill="#365270" stroke="none" stroke-width="1"/><circle cx="960" cy="35" r="1.15" fill="#365270" stroke="none" stroke-width="1"/><circle cx="763" cy="159" r="0.55" fill="#365270" stroke="none" stroke-width="1"/><circle cx="723" cy="399" r="0.8" fill="#365270" stroke="none" stroke-width="1"/><circle cx="945" cy="241" r="0.55" fill="#365270" stroke="none" stroke-width="1"/><circle cx="648" cy="22" r="0.8" fill="#365270" stroke="none" stroke-width="1"/><circle cx="170" cy="242" r="0.8" fill="#365270" stroke="none" stroke-width="1"/><circle cx="669" cy="277" r="0.8" fill="#365270" stroke="none" stroke-width="1"/><circle cx="398" cy="177" r="1.15" fill="#365270" stroke="none" stroke-width="1"/><circle cx="919" cy="257" r="0.55" fill="#365270" stroke="none" stroke-width="1"/></g>
+<rect x="32" y="31" width="5" height="52" rx="2" fill="#68edf1" stroke="none" />
+<text x="54" y="53" fill="#f0f6ff" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="700" text-anchor="start">Contribution hunter</text>
+<text x="54" y="80" fill="#9dafc9" font-family="Consolas, Liberation Mono, monospace" font-size="15" font-weight="400" text-anchor="start">@shindesiddhant-415  /  28 Dec 2025 – 27 Dec 2026</text>
+<rect x="528" y="23" width="132" height="69" rx="10" fill="#0b1425" stroke="#233551" />
+<text x="541" y="46" fill="#9dafc9" font-family="Consolas, Liberation Mono, monospace" font-size="13" font-weight="600" text-anchor="start">TOTAL</text>
+<text x="541" y="77" fill="#f0f6ff" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="700" text-anchor="start">284</text>
+<rect x="670" y="23" width="132" height="69" rx="10" fill="#0b1425" stroke="#233551" />
+<text x="683" y="46" fill="#9dafc9" font-family="Consolas, Liberation Mono, monospace" font-size="13" font-weight="600" text-anchor="start">ACTIVE DAYS</text>
+<text x="683" y="77" fill="#f0f6ff" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="700" text-anchor="start">74</text>
+<rect x="812" y="23" width="132" height="69" rx="10" fill="#0b1425" stroke="#233551" />
+<text x="825" y="46" fill="#9dafc9" font-family="Consolas, Liberation Mono, monospace" font-size="13" font-weight="600" text-anchor="start">BEST DAY</text>
+<text x="825" y="77" fill="#f0f6ff" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="700" text-anchor="start">14</text>
+<rect x="954" y="23" width="132" height="69" rx="10" fill="#0b1425" stroke="#233551" />
+<text x="967" y="46" fill="#9dafc9" font-family="Consolas, Liberation Mono, monospace" font-size="13" font-weight="600" text-anchor="start">BEST STREAK</text>
+<text x="967" y="77" fill="#f0f6ff" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="700" text-anchor="start">8d</text>
+<rect x="25" y="175" width="1070" height="153" rx="12" fill="#050b16" stroke="#233551" />
+<text x="70" y="354" fill="#9dafc9" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="500" text-anchor="middle">Jan</text>
+<text x="166.35" y="354" fill="#9dafc9" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="500" text-anchor="middle">Feb</text>
+<text x="243.42" y="354" fill="#9dafc9" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="500" text-anchor="middle">Mar</text>
+<text x="320.5" y="354" fill="#9dafc9" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="500" text-anchor="middle">Apr</text>
+<text x="397.58" y="354" fill="#9dafc9" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="500" text-anchor="middle">May</text>
+<text x="493.92" y="354" fill="#9dafc9" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="500" text-anchor="middle">Jun</text>
+<text x="571" y="354" fill="#9dafc9" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="500" text-anchor="middle">Jul</text>
+<text x="648.08" y="354" fill="#9dafc9" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="500" text-anchor="middle">Aug</text>
+<text x="744.42" y="354" fill="#9dafc9" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="500" text-anchor="middle">Sep</text>
+<text x="821.5" y="354" fill="#9dafc9" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="500" text-anchor="middle">Oct</text>
+<text x="917.85" y="354" fill="#9dafc9" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="500" text-anchor="middle">Nov</text>
+<text x="994.92" y="354" fill="#9dafc9" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="500" text-anchor="middle">Dec</text>
+<text x="44" y="221" fill="#9dafc9" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="500" text-anchor="middle">M</text>
+<text x="44" y="257" fill="#9dafc9" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="500" text-anchor="middle">W</text>
+<text x="44" y="293" fill="#9dafc9" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="500" text-anchor="middle">F</text>
+<rect x="62.6" y="190.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="62.6" y="208.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="62.6" y="226.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="62.6" y="244.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="62.6" y="262.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="62.6" y="280.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="62.6" y="298.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="81.87" y="190.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="81.87" y="208.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="81.87" y="226.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="81.87" y="244.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="81.87" y="262.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="81.87" y="280.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="81.87" y="298.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="101.14" y="190.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="101.14" y="208.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="101.14" y="226.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="101.14" y="244.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="101.14" y="262.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="101.14" y="280.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="101.14" y="298.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="120.41" y="190.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="120.41" y="208.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="120.41" y="226.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="120.41" y="244.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="120.41" y="262.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="120.41" y="280.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="120.41" y="298.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="139.68" y="190.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="139.68" y="208.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="139.68" y="226.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="139.68" y="244.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="139.68" y="262.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="139.68" y="280.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<g><title>2026-01-30: 2</title>
+<rect x="139.68" y="280.6" width="14.8" height="14.8" rx="3" fill="#13533f" stroke="none" />
+<g class="motion" opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.0000000;0.0622974;0.0682974;0.9510000;1.0000000" calcMode="linear" dur="24s" repeatCount="indefinite"/>
+<rect x="139.68" y="280.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<circle cx="147.08" cy="288" r="1.8" fill="#68edf1" stroke="none" stroke-width="1"/>
+</g></g>
+<rect x="139.68" y="298.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<g><title>2026-01-31: 5</title>
+<rect x="139.68" y="298.6" width="14.8" height="14.8" rx="3" fill="#19845b" stroke="none" />
+<g class="motion" opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.0000000;0.0664749;0.0724749;0.9510000;1.0000000" calcMode="linear" dur="24s" repeatCount="indefinite"/>
+<rect x="139.68" y="298.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<circle cx="147.08" cy="306" r="1.8" fill="#68edf1" stroke="none" stroke-width="1"/>
+</g></g>
+<rect x="158.95" y="190.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<g><title>2026-02-01: 2</title>
+<rect x="158.95" y="190.6" width="14.8" height="14.8" rx="3" fill="#13533f" stroke="none" />
+<g class="motion" opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.0000000;0.0919353;0.0979353;0.9510000;1.0000000" calcMode="linear" dur="24s" repeatCount="indefinite"/>
+<rect x="158.95" y="190.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<circle cx="166.35" cy="198" r="1.8" fill="#68edf1" stroke="none" stroke-width="1"/>
+</g></g>
+<rect x="158.95" y="208.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="158.95" y="226.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="158.95" y="244.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="158.95" y="262.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="158.95" y="280.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="158.95" y="298.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="178.22" y="190.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="178.22" y="208.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="178.22" y="226.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="178.22" y="244.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="178.22" y="262.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="178.22" y="280.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="178.22" y="298.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="197.48" y="190.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="197.48" y="208.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="197.48" y="226.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="197.48" y="244.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="197.48" y="262.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="197.48" y="280.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="197.48" y="298.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="216.75" y="190.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="216.75" y="208.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="216.75" y="226.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="216.75" y="244.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="216.75" y="262.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="216.75" y="280.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="216.75" y="298.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="236.02" y="190.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="236.02" y="208.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="236.02" y="226.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="236.02" y="244.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="236.02" y="262.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="236.02" y="280.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="236.02" y="298.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="255.29" y="190.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="255.29" y="208.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="255.29" y="226.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="255.29" y="244.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="255.29" y="262.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="255.29" y="280.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="255.29" y="298.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="274.56" y="190.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<g><title>2026-03-15: 1</title>
+<rect x="274.56" y="190.6" width="14.8" height="14.8" rx="3" fill="#13533f" stroke="none" />
+<g class="motion" opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.0000000;0.1187673;0.1247673;0.9510000;1.0000000" calcMode="linear" dur="24s" repeatCount="indefinite"/>
+<rect x="274.56" y="190.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<circle cx="281.96" cy="198" r="1.8" fill="#68edf1" stroke="none" stroke-width="1"/>
+</g></g>
+<rect x="274.56" y="208.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<g><title>2026-03-16: 2</title>
+<rect x="274.56" y="208.6" width="14.8" height="14.8" rx="3" fill="#13533f" stroke="none" />
+<g class="motion" opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.0000000;0.1229447;0.1289447;0.9510000;1.0000000" calcMode="linear" dur="24s" repeatCount="indefinite"/>
+<rect x="274.56" y="208.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<circle cx="281.96" cy="216" r="1.8" fill="#68edf1" stroke="none" stroke-width="1"/>
+</g></g>
+<rect x="274.56" y="226.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="274.56" y="244.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="274.56" y="262.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="274.56" y="280.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="274.56" y="298.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="293.83" y="190.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="293.83" y="208.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="293.83" y="226.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="293.83" y="244.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="293.83" y="262.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="293.83" y="280.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="293.83" y="298.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="313.1" y="190.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="313.1" y="208.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="313.1" y="226.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="313.1" y="244.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="313.1" y="262.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<g><title>2026-04-02: 6</title>
+<rect x="313.1" y="262.6" width="14.8" height="14.8" rx="3" fill="#19845b" stroke="none" />
+<g class="motion" opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.0000000;0.1383413;0.1443413;0.9510000;1.0000000" calcMode="linear" dur="24s" repeatCount="indefinite"/>
+<rect x="313.1" y="262.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<circle cx="320.5" cy="270" r="1.8" fill="#68edf1" stroke="none" stroke-width="1"/>
+</g></g>
+<rect x="313.1" y="280.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="313.1" y="298.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="332.37" y="190.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="332.37" y="208.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="332.37" y="226.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="332.37" y="244.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="332.37" y="262.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="332.37" y="280.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="332.37" y="298.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="351.64" y="190.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="351.64" y="208.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="351.64" y="226.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="351.64" y="244.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="351.64" y="262.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="351.64" y="280.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="351.64" y="298.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="370.91" y="190.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="370.91" y="208.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="370.91" y="226.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="370.91" y="244.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="370.91" y="262.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="370.91" y="280.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="370.91" y="298.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="390.18" y="190.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="390.18" y="208.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="390.18" y="226.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="390.18" y="244.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="390.18" y="262.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="390.18" y="280.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="390.18" y="298.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="409.45" y="190.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="409.45" y="208.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="409.45" y="226.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="409.45" y="244.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="409.45" y="262.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="409.45" y="280.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="409.45" y="298.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="428.72" y="190.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="428.72" y="208.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="428.72" y="226.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="428.72" y="244.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="428.72" y="262.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="428.72" y="280.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="428.72" y="298.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="447.98" y="190.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="447.98" y="208.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="447.98" y="226.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="447.98" y="244.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="447.98" y="262.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="447.98" y="280.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="447.98" y="298.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<g><title>2026-05-23: 1</title>
+<rect x="447.98" y="298.6" width="14.8" height="14.8" rx="3" fill="#13533f" stroke="none" />
+<g class="motion" opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.0000000;0.1707410;0.1767410;0.9510000;1.0000000" calcMode="linear" dur="24s" repeatCount="indefinite"/>
+<rect x="447.98" y="298.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<circle cx="455.38" cy="306" r="1.8" fill="#68edf1" stroke="none" stroke-width="1"/>
+</g></g>
+<rect x="467.25" y="190.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="467.25" y="208.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="467.25" y="226.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="467.25" y="244.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="467.25" y="262.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="467.25" y="280.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="467.25" y="298.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="486.52" y="190.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="486.52" y="208.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="486.52" y="226.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="486.52" y="244.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<g><title>2026-06-03: 1</title>
+<rect x="486.52" y="244.6" width="14.8" height="14.8" rx="3" fill="#13533f" stroke="none" />
+<g class="motion" opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.0000000;0.1861376;0.1921376;0.9510000;1.0000000" calcMode="linear" dur="24s" repeatCount="indefinite"/>
+<rect x="486.52" y="244.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<circle cx="493.92" cy="252" r="1.8" fill="#68edf1" stroke="none" stroke-width="1"/>
+</g></g>
+<rect x="486.52" y="262.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="486.52" y="280.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="486.52" y="298.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="505.79" y="190.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="505.79" y="208.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="505.79" y="226.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="505.79" y="244.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="505.79" y="262.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="505.79" y="280.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="505.79" y="298.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="525.06" y="190.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="525.06" y="208.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="525.06" y="226.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="525.06" y="244.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="525.06" y="262.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<g><title>2026-06-18: 9</title>
+<rect x="525.06" y="262.6" width="14.8" height="14.8" rx="3" fill="#2bc278" stroke="none" />
+<g class="motion" opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.0000000;0.1960091;0.2020091;0.9510000;1.0000000" calcMode="linear" dur="24s" repeatCount="indefinite"/>
+<rect x="525.06" y="262.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<circle cx="532.46" cy="270" r="1.8" fill="#68edf1" stroke="none" stroke-width="1"/>
+</g></g>
+<rect x="525.06" y="280.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="525.06" y="298.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="544.33" y="190.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="544.33" y="208.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="544.33" y="226.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="544.33" y="244.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="544.33" y="262.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<g><title>2026-06-25: 1</title>
+<rect x="544.33" y="262.6" width="14.8" height="14.8" rx="3" fill="#13533f" stroke="none" />
+<g class="motion" opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.0000000;0.2004811;0.2064811;0.9510000;1.0000000" calcMode="linear" dur="24s" repeatCount="indefinite"/>
+<rect x="544.33" y="262.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<circle cx="551.73" cy="270" r="1.8" fill="#68edf1" stroke="none" stroke-width="1"/>
+</g></g>
+<rect x="544.33" y="280.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="544.33" y="298.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="563.6" y="190.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="563.6" y="208.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="563.6" y="226.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="563.6" y="244.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="563.6" y="262.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="563.6" y="280.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="563.6" y="298.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="582.87" y="190.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="582.87" y="208.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="582.87" y="226.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="582.87" y="244.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="582.87" y="262.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="582.87" y="280.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="582.87" y="298.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="602.14" y="190.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="602.14" y="208.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="602.14" y="226.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="602.14" y="244.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="602.14" y="262.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="602.14" y="280.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="602.14" y="298.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="621.41" y="190.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="621.41" y="208.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="621.41" y="226.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="621.41" y="244.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="621.41" y="262.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="621.41" y="280.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="621.41" y="298.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="640.68" y="190.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="640.68" y="208.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="640.68" y="226.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="640.68" y="244.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="640.68" y="262.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<g><title>2026-07-30: 1</title>
+<rect x="640.68" y="262.6" width="14.8" height="14.8" rx="3" fill="#13533f" stroke="none" />
+<g class="motion" opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.0000000;0.2228411;0.2288411;0.9510000;1.0000000" calcMode="linear" dur="24s" repeatCount="indefinite"/>
+<rect x="640.68" y="262.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<circle cx="648.08" cy="270" r="1.8" fill="#68edf1" stroke="none" stroke-width="1"/>
+</g></g>
+<rect x="640.68" y="280.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<g><title>2026-07-31: 5</title>
+<rect x="640.68" y="280.6" width="14.8" height="14.8" rx="3" fill="#19845b" stroke="none" />
+<g class="motion" opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.0000000;0.2270185;0.2330185;0.9510000;1.0000000" calcMode="linear" dur="24s" repeatCount="indefinite"/>
+<rect x="640.68" y="280.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<circle cx="648.08" cy="288" r="1.8" fill="#68edf1" stroke="none" stroke-width="1"/>
+</g></g>
+<rect x="640.68" y="298.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="659.95" y="190.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<g><title>2026-08-02: 2</title>
+<rect x="659.95" y="190.6" width="14.8" height="14.8" rx="3" fill="#13533f" stroke="none" />
+<g class="motion" opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.0000000;0.2483790;0.2543790;0.9510000;1.0000000" calcMode="linear" dur="24s" repeatCount="indefinite"/>
+<rect x="659.95" y="190.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<circle cx="667.35" cy="198" r="1.8" fill="#68edf1" stroke="none" stroke-width="1"/>
+</g></g>
+<rect x="659.95" y="208.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="659.95" y="226.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="659.95" y="244.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="659.95" y="262.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="659.95" y="280.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="659.95" y="298.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<g><title>2026-08-08: 2</title>
+<rect x="659.95" y="298.6" width="14.8" height="14.8" rx="3" fill="#13533f" stroke="none" />
+<g class="motion" opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.0000000;0.2734437;0.2794437;0.9510000;1.0000000" calcMode="linear" dur="24s" repeatCount="indefinite"/>
+<rect x="659.95" y="298.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<circle cx="667.35" cy="306" r="1.8" fill="#68edf1" stroke="none" stroke-width="1"/>
+</g></g>
+<rect x="679.22" y="190.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="679.22" y="208.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<g><title>2026-08-10: 9</title>
+<rect x="679.22" y="208.6" width="14.8" height="14.8" rx="3" fill="#2bc278" stroke="none" />
+<g class="motion" opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.0000000;0.2948042;0.3008042;0.9510000;1.0000000" calcMode="linear" dur="24s" repeatCount="indefinite"/>
+<rect x="679.22" y="208.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<circle cx="686.62" cy="216" r="1.8" fill="#68edf1" stroke="none" stroke-width="1"/>
+</g></g>
+<rect x="679.22" y="226.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<g><title>2026-08-11: 3</title>
+<rect x="679.22" y="226.6" width="14.8" height="14.8" rx="3" fill="#13533f" stroke="none" />
+<g class="motion" opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.0000000;0.2989816;0.3049816;0.9510000;1.0000000" calcMode="linear" dur="24s" repeatCount="indefinite"/>
+<rect x="679.22" y="226.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<circle cx="686.62" cy="234" r="1.8" fill="#68edf1" stroke="none" stroke-width="1"/>
+</g></g>
+<rect x="679.22" y="244.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="679.22" y="262.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<g><title>2026-08-13: 2</title>
+<rect x="679.22" y="262.6" width="14.8" height="14.8" rx="3" fill="#13533f" stroke="none" />
+<g class="motion" opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.0000000;0.3073365;0.3133365;0.9510000;1.0000000" calcMode="linear" dur="24s" repeatCount="indefinite"/>
+<rect x="679.22" y="262.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<circle cx="686.62" cy="270" r="1.8" fill="#68edf1" stroke="none" stroke-width="1"/>
+</g></g>
+<rect x="679.22" y="280.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="679.22" y="298.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="698.48" y="190.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="698.48" y="208.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="698.48" y="226.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="698.48" y="244.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<g><title>2026-08-19: 2</title>
+<rect x="698.48" y="244.6" width="14.8" height="14.8" rx="3" fill="#13533f" stroke="none" />
+<g class="motion" opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.0000000;0.3134561;0.3194561;0.9510000;1.0000000" calcMode="linear" dur="24s" repeatCount="indefinite"/>
+<rect x="698.48" y="244.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<circle cx="705.88" cy="252" r="1.8" fill="#68edf1" stroke="none" stroke-width="1"/>
+</g></g>
+<rect x="698.48" y="262.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="698.48" y="280.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<g><title>2026-08-21: 10</title>
+<rect x="698.48" y="280.6" width="14.8" height="14.8" rx="3" fill="#2bc278" stroke="none" />
+<g class="motion" opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.0000000;0.3218110;0.3278110;0.9510000;1.0000000" calcMode="linear" dur="24s" repeatCount="indefinite"/>
+<rect x="698.48" y="280.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<circle cx="705.88" cy="288" r="1.8" fill="#68edf1" stroke="none" stroke-width="1"/>
+</g></g>
+<rect x="698.48" y="298.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<g><title>2026-08-22: 5</title>
+<rect x="698.48" y="298.6" width="14.8" height="14.8" rx="3" fill="#19845b" stroke="none" />
+<g class="motion" opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.0000000;0.3259884;0.3319884;0.9510000;1.0000000" calcMode="linear" dur="24s" repeatCount="indefinite"/>
+<rect x="698.48" y="298.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<circle cx="705.88" cy="306" r="1.8" fill="#68edf1" stroke="none" stroke-width="1"/>
+</g></g>
+<rect x="717.75" y="190.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<g><title>2026-08-23: 9</title>
+<rect x="717.75" y="190.6" width="14.8" height="14.8" rx="3" fill="#2bc278" stroke="none" />
+<g class="motion" opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.0000000;0.3514489;0.3574489;0.9510000;1.0000000" calcMode="linear" dur="24s" repeatCount="indefinite"/>
+<rect x="717.75" y="190.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<circle cx="725.15" cy="198" r="1.8" fill="#68edf1" stroke="none" stroke-width="1"/>
+</g></g>
+<rect x="717.75" y="208.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<g><title>2026-08-24: 1</title>
+<rect x="717.75" y="208.6" width="14.8" height="14.8" rx="3" fill="#13533f" stroke="none" />
+<g class="motion" opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.0000000;0.3556263;0.3616263;0.9510000;1.0000000" calcMode="linear" dur="24s" repeatCount="indefinite"/>
+<rect x="717.75" y="208.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<circle cx="725.15" cy="216" r="1.8" fill="#68edf1" stroke="none" stroke-width="1"/>
+</g></g>
+<rect x="717.75" y="226.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<g><title>2026-08-25: 3</title>
+<rect x="717.75" y="226.6" width="14.8" height="14.8" rx="3" fill="#13533f" stroke="none" />
+<g class="motion" opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.0000000;0.3598037;0.3658037;0.9510000;1.0000000" calcMode="linear" dur="24s" repeatCount="indefinite"/>
+<rect x="717.75" y="226.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<circle cx="725.15" cy="234" r="1.8" fill="#68edf1" stroke="none" stroke-width="1"/>
+</g></g>
+<rect x="717.75" y="244.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<g><title>2026-08-26: 3</title>
+<rect x="717.75" y="244.6" width="14.8" height="14.8" rx="3" fill="#13533f" stroke="none" />
+<g class="motion" opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.0000000;0.3639812;0.3699812;0.9510000;1.0000000" calcMode="linear" dur="24s" repeatCount="indefinite"/>
+<rect x="717.75" y="244.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<circle cx="725.15" cy="252" r="1.8" fill="#68edf1" stroke="none" stroke-width="1"/>
+</g></g>
+<rect x="717.75" y="262.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<g><title>2026-08-27: 1</title>
+<rect x="717.75" y="262.6" width="14.8" height="14.8" rx="3" fill="#13533f" stroke="none" />
+<g class="motion" opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.0000000;0.3681586;0.3741586;0.9510000;1.0000000" calcMode="linear" dur="24s" repeatCount="indefinite"/>
+<rect x="717.75" y="262.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<circle cx="725.15" cy="270" r="1.8" fill="#68edf1" stroke="none" stroke-width="1"/>
+</g></g>
+<rect x="717.75" y="280.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<g><title>2026-08-28: 1</title>
+<rect x="717.75" y="280.6" width="14.8" height="14.8" rx="3" fill="#13533f" stroke="none" />
+<g class="motion" opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.0000000;0.3723361;0.3783361;0.9510000;1.0000000" calcMode="linear" dur="24s" repeatCount="indefinite"/>
+<rect x="717.75" y="280.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<circle cx="725.15" cy="288" r="1.8" fill="#68edf1" stroke="none" stroke-width="1"/>
+</g></g>
+<rect x="717.75" y="298.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="737.02" y="190.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<g><title>2026-08-30: 4</title>
+<rect x="737.02" y="190.6" width="14.8" height="14.8" rx="3" fill="#19845b" stroke="none" />
+<g class="motion" opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.0000000;0.3936966;0.3996966;0.9510000;1.0000000" calcMode="linear" dur="24s" repeatCount="indefinite"/>
+<rect x="737.02" y="190.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<circle cx="744.42" cy="198" r="1.8" fill="#68edf1" stroke="none" stroke-width="1"/>
+</g></g>
+<rect x="737.02" y="208.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="737.02" y="226.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="737.02" y="244.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<g><title>2026-09-02: 4</title>
+<rect x="737.02" y="244.6" width="14.8" height="14.8" rx="3" fill="#19845b" stroke="none" />
+<g class="motion" opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.0000000;0.4062289;0.4122289;0.9510000;1.0000000" calcMode="linear" dur="24s" repeatCount="indefinite"/>
+<rect x="737.02" y="244.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<circle cx="744.42" cy="252" r="1.8" fill="#68edf1" stroke="none" stroke-width="1"/>
+</g></g>
+<rect x="737.02" y="262.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="737.02" y="280.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<g><title>2026-09-04: 12</title>
+<rect x="737.02" y="280.6" width="14.8" height="14.8" rx="3" fill="#76f59f" stroke="none" />
+<g class="motion" opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.0000000;0.4145838;0.4205838;0.9510000;1.0000000" calcMode="linear" dur="24s" repeatCount="indefinite"/>
+<rect x="737.02" y="280.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<circle cx="744.42" cy="288" r="1.8" fill="#68edf1" stroke="none" stroke-width="1"/>
+</g></g>
+<rect x="737.02" y="298.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<g><title>2026-09-05: 4</title>
+<rect x="737.02" y="298.6" width="14.8" height="14.8" rx="3" fill="#19845b" stroke="none" />
+<g class="motion" opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.0000000;0.4187612;0.4247612;0.9510000;1.0000000" calcMode="linear" dur="24s" repeatCount="indefinite"/>
+<rect x="737.02" y="298.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<circle cx="744.42" cy="306" r="1.8" fill="#68edf1" stroke="none" stroke-width="1"/>
+</g></g>
+<rect x="756.29" y="190.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="756.29" y="208.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<g><title>2026-09-07: 11</title>
+<rect x="756.29" y="208.6" width="14.8" height="14.8" rx="3" fill="#76f59f" stroke="none" />
+<g class="motion" opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.0000000;0.4401218;0.4461218;0.9510000;1.0000000" calcMode="linear" dur="24s" repeatCount="indefinite"/>
+<rect x="756.29" y="208.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<circle cx="763.69" cy="216" r="1.8" fill="#68edf1" stroke="none" stroke-width="1"/>
+</g></g>
+<rect x="756.29" y="226.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<g><title>2026-09-08: 1</title>
+<rect x="756.29" y="226.6" width="14.8" height="14.8" rx="3" fill="#13533f" stroke="none" />
+<g class="motion" opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.0000000;0.4442992;0.4502992;0.9510000;1.0000000" calcMode="linear" dur="24s" repeatCount="indefinite"/>
+<rect x="756.29" y="226.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<circle cx="763.69" cy="234" r="1.8" fill="#68edf1" stroke="none" stroke-width="1"/>
+</g></g>
+<rect x="756.29" y="244.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<g><title>2026-09-09: 6</title>
+<rect x="756.29" y="244.6" width="14.8" height="14.8" rx="3" fill="#19845b" stroke="none" />
+<g class="motion" opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.0000000;0.4484766;0.4544766;0.9510000;1.0000000" calcMode="linear" dur="24s" repeatCount="indefinite"/>
+<rect x="756.29" y="244.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<circle cx="763.69" cy="252" r="1.8" fill="#68edf1" stroke="none" stroke-width="1"/>
+</g></g>
+<rect x="756.29" y="262.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<g><title>2026-09-10: 2</title>
+<rect x="756.29" y="262.6" width="14.8" height="14.8" rx="3" fill="#13533f" stroke="none" />
+<g class="motion" opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.0000000;0.4526541;0.4586541;0.9510000;1.0000000" calcMode="linear" dur="24s" repeatCount="indefinite"/>
+<rect x="756.29" y="262.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<circle cx="763.69" cy="270" r="1.8" fill="#68edf1" stroke="none" stroke-width="1"/>
+</g></g>
+<rect x="756.29" y="280.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<g><title>2026-09-11: 2</title>
+<rect x="756.29" y="280.6" width="14.8" height="14.8" rx="3" fill="#13533f" stroke="none" />
+<g class="motion" opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.0000000;0.4568315;0.4628315;0.9510000;1.0000000" calcMode="linear" dur="24s" repeatCount="indefinite"/>
+<rect x="756.29" y="280.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<circle cx="763.69" cy="288" r="1.8" fill="#68edf1" stroke="none" stroke-width="1"/>
+</g></g>
+<rect x="756.29" y="298.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="775.56" y="190.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="775.56" y="208.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="775.56" y="226.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<g><title>2026-09-15: 5</title>
+<rect x="775.56" y="226.6" width="14.8" height="14.8" rx="3" fill="#19845b" stroke="none" />
+<g class="motion" opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.0000000;0.4701378;0.4761378;0.9510000;1.0000000" calcMode="linear" dur="24s" repeatCount="indefinite"/>
+<rect x="775.56" y="226.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<circle cx="782.96" cy="234" r="1.8" fill="#68edf1" stroke="none" stroke-width="1"/>
+</g></g>
+<rect x="775.56" y="244.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="775.56" y="262.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="775.56" y="280.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<g><title>2026-09-18: 3</title>
+<rect x="775.56" y="280.6" width="14.8" height="14.8" rx="3" fill="#13533f" stroke="none" />
+<g class="motion" opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.0000000;0.4826701;0.4886701;0.9510000;1.0000000" calcMode="linear" dur="24s" repeatCount="indefinite"/>
+<rect x="775.56" y="280.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<circle cx="782.96" cy="288" r="1.8" fill="#68edf1" stroke="none" stroke-width="1"/>
+</g></g>
+<rect x="775.56" y="298.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<g><title>2026-09-19: 4</title>
+<rect x="775.56" y="298.6" width="14.8" height="14.8" rx="3" fill="#19845b" stroke="none" />
+<g class="motion" opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.0000000;0.4868476;0.4928476;0.9510000;1.0000000" calcMode="linear" dur="24s" repeatCount="indefinite"/>
+<rect x="775.56" y="298.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<circle cx="782.96" cy="306" r="1.8" fill="#68edf1" stroke="none" stroke-width="1"/>
+</g></g>
+<rect x="794.83" y="190.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="794.83" y="208.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="794.83" y="226.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="794.83" y="244.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="794.83" y="262.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="794.83" y="280.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<g><title>2026-09-25: 2</title>
+<rect x="794.83" y="280.6" width="14.8" height="14.8" rx="3" fill="#13533f" stroke="none" />
+<g class="motion" opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.0000000;0.4929672;0.4989672;0.9510000;1.0000000" calcMode="linear" dur="24s" repeatCount="indefinite"/>
+<rect x="794.83" y="280.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<circle cx="802.23" cy="288" r="1.8" fill="#68edf1" stroke="none" stroke-width="1"/>
+</g></g>
+<rect x="794.83" y="298.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<g><title>2026-09-26: 2</title>
+<rect x="794.83" y="298.6" width="14.8" height="14.8" rx="3" fill="#13533f" stroke="none" />
+<g class="motion" opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.0000000;0.4971446;0.5031446;0.9510000;1.0000000" calcMode="linear" dur="24s" repeatCount="indefinite"/>
+<rect x="794.83" y="298.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<circle cx="802.23" cy="306" r="1.8" fill="#68edf1" stroke="none" stroke-width="1"/>
+</g></g>
+<rect x="814.1" y="190.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<g><title>2026-09-27: 1</title>
+<rect x="814.1" y="190.6" width="14.8" height="14.8" rx="3" fill="#13533f" stroke="none" />
+<g class="motion" opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.0000000;0.5226051;0.5286051;0.9510000;1.0000000" calcMode="linear" dur="24s" repeatCount="indefinite"/>
+<rect x="814.1" y="190.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<circle cx="821.5" cy="198" r="1.8" fill="#68edf1" stroke="none" stroke-width="1"/>
+</g></g>
+<rect x="814.1" y="208.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<g><title>2026-09-28: 6</title>
+<rect x="814.1" y="208.6" width="14.8" height="14.8" rx="3" fill="#19845b" stroke="none" />
+<g class="motion" opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.0000000;0.5267825;0.5327825;0.9510000;1.0000000" calcMode="linear" dur="24s" repeatCount="indefinite"/>
+<rect x="814.1" y="208.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<circle cx="821.5" cy="216" r="1.8" fill="#68edf1" stroke="none" stroke-width="1"/>
+</g></g>
+<rect x="814.1" y="226.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="814.1" y="244.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="814.1" y="262.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="814.1" y="280.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="814.1" y="298.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="833.37" y="190.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="833.37" y="208.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="833.37" y="226.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="833.37" y="244.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="833.37" y="262.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="833.37" y="280.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<g><title>2026-10-09: 1</title>
+<rect x="833.37" y="280.6" width="14.8" height="14.8" rx="3" fill="#13533f" stroke="none" />
+<g class="motion" opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.0000000;0.5440803;0.5500803;0.9510000;1.0000000" calcMode="linear" dur="24s" repeatCount="indefinite"/>
+<rect x="833.37" y="280.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<circle cx="840.77" cy="288" r="1.8" fill="#68edf1" stroke="none" stroke-width="1"/>
+</g></g>
+<rect x="833.37" y="298.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<g><title>2026-10-10: 2</title>
+<rect x="833.37" y="298.6" width="14.8" height="14.8" rx="3" fill="#13533f" stroke="none" />
+<g class="motion" opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.0000000;0.5482577;0.5542577;0.9510000;1.0000000" calcMode="linear" dur="24s" repeatCount="indefinite"/>
+<rect x="833.37" y="298.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<circle cx="840.77" cy="306" r="1.8" fill="#68edf1" stroke="none" stroke-width="1"/>
+</g></g>
+<rect x="852.64" y="190.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="852.64" y="208.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="852.64" y="226.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<g><title>2026-10-13: 7</title>
+<rect x="852.64" y="226.6" width="14.8" height="14.8" rx="3" fill="#19845b" stroke="none" />
+<g class="motion" opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.0000000;0.5655556;0.5715556;0.9510000;1.0000000" calcMode="linear" dur="24s" repeatCount="indefinite"/>
+<rect x="852.64" y="226.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<circle cx="860.04" cy="234" r="1.8" fill="#68edf1" stroke="none" stroke-width="1"/>
+</g></g>
+<rect x="852.64" y="244.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<g><title>2026-10-14: 1</title>
+<rect x="852.64" y="244.6" width="14.8" height="14.8" rx="3" fill="#13533f" stroke="none" />
+<g class="motion" opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.0000000;0.5697330;0.5757330;0.9510000;1.0000000" calcMode="linear" dur="24s" repeatCount="indefinite"/>
+<rect x="852.64" y="244.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<circle cx="860.04" cy="252" r="1.8" fill="#68edf1" stroke="none" stroke-width="1"/>
+</g></g>
+<rect x="852.64" y="262.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="852.64" y="280.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="852.64" y="298.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="871.91" y="190.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="871.91" y="208.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="871.91" y="226.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<g><title>2026-10-20: 14</title>
+<rect x="871.91" y="226.6" width="14.8" height="14.8" rx="3" fill="#76f59f" stroke="none" />
+<g class="motion" opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.0000000;0.5758526;0.5818526;0.9510000;1.0000000" calcMode="linear" dur="24s" repeatCount="indefinite"/>
+<rect x="871.91" y="226.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<circle cx="879.31" cy="234" r="1.8" fill="#68edf1" stroke="none" stroke-width="1"/>
+</g></g>
+<rect x="871.91" y="244.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="871.91" y="262.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<g><title>2026-10-22: 2</title>
+<rect x="871.91" y="262.6" width="14.8" height="14.8" rx="3" fill="#13533f" stroke="none" />
+<g class="motion" opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.0000000;0.5842075;0.5902075;0.9510000;1.0000000" calcMode="linear" dur="24s" repeatCount="indefinite"/>
+<rect x="871.91" y="262.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<circle cx="879.31" cy="270" r="1.8" fill="#68edf1" stroke="none" stroke-width="1"/>
+</g></g>
+<rect x="871.91" y="280.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<g><title>2026-10-23: 4</title>
+<rect x="871.91" y="280.6" width="14.8" height="14.8" rx="3" fill="#19845b" stroke="none" />
+<g class="motion" opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.0000000;0.5883849;0.5943849;0.9510000;1.0000000" calcMode="linear" dur="24s" repeatCount="indefinite"/>
+<rect x="871.91" y="280.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<circle cx="879.31" cy="288" r="1.8" fill="#68edf1" stroke="none" stroke-width="1"/>
+</g></g>
+<rect x="871.91" y="298.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="891.18" y="190.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="891.18" y="208.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<g><title>2026-10-26: 2</title>
+<rect x="891.18" y="208.6" width="14.8" height="14.8" rx="3" fill="#13533f" stroke="none" />
+<g class="motion" opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.0000000;0.6056827;0.6116827;0.9510000;1.0000000" calcMode="linear" dur="24s" repeatCount="indefinite"/>
+<rect x="891.18" y="208.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<circle cx="898.58" cy="216" r="1.8" fill="#68edf1" stroke="none" stroke-width="1"/>
+</g></g>
+<rect x="891.18" y="226.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<g><title>2026-10-27: 5</title>
+<rect x="891.18" y="226.6" width="14.8" height="14.8" rx="3" fill="#19845b" stroke="none" />
+<g class="motion" opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.0000000;0.6098602;0.6158602;0.9510000;1.0000000" calcMode="linear" dur="24s" repeatCount="indefinite"/>
+<rect x="891.18" y="226.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<circle cx="898.58" cy="234" r="1.8" fill="#68edf1" stroke="none" stroke-width="1"/>
+</g></g>
+<rect x="891.18" y="244.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="891.18" y="262.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="891.18" y="280.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<g><title>2026-10-30: 1</title>
+<rect x="891.18" y="280.6" width="14.8" height="14.8" rx="3" fill="#13533f" stroke="none" />
+<g class="motion" opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.0000000;0.6223925;0.6283925;0.9510000;1.0000000" calcMode="linear" dur="24s" repeatCount="indefinite"/>
+<rect x="891.18" y="280.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<circle cx="898.58" cy="288" r="1.8" fill="#68edf1" stroke="none" stroke-width="1"/>
+</g></g>
+<rect x="891.18" y="298.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<g><title>2026-10-31: 10</title>
+<rect x="891.18" y="298.6" width="14.8" height="14.8" rx="3" fill="#2bc278" stroke="none" />
+<g class="motion" opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.0000000;0.6265699;0.6325699;0.9510000;1.0000000" calcMode="linear" dur="24s" repeatCount="indefinite"/>
+<rect x="891.18" y="298.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<circle cx="898.58" cy="306" r="1.8" fill="#68edf1" stroke="none" stroke-width="1"/>
+</g></g>
+<rect x="910.45" y="190.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<g><title>2026-11-01: 6</title>
+<rect x="910.45" y="190.6" width="14.8" height="14.8" rx="3" fill="#19845b" stroke="none" />
+<g class="motion" opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.0000000;0.6520303;0.6580303;0.9510000;1.0000000" calcMode="linear" dur="24s" repeatCount="indefinite"/>
+<rect x="910.45" y="190.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<circle cx="917.85" cy="198" r="1.8" fill="#68edf1" stroke="none" stroke-width="1"/>
+</g></g>
+<rect x="910.45" y="208.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<g><title>2026-11-02: 1</title>
+<rect x="910.45" y="208.6" width="14.8" height="14.8" rx="3" fill="#13533f" stroke="none" />
+<g class="motion" opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.0000000;0.6562078;0.6622078;0.9510000;1.0000000" calcMode="linear" dur="24s" repeatCount="indefinite"/>
+<rect x="910.45" y="208.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<circle cx="917.85" cy="216" r="1.8" fill="#68edf1" stroke="none" stroke-width="1"/>
+</g></g>
+<rect x="910.45" y="226.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="910.45" y="244.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="910.45" y="262.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<g><title>2026-11-05: 2</title>
+<rect x="910.45" y="262.6" width="14.8" height="14.8" rx="3" fill="#13533f" stroke="none" />
+<g class="motion" opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.0000000;0.6687401;0.6747401;0.9510000;1.0000000" calcMode="linear" dur="24s" repeatCount="indefinite"/>
+<rect x="910.45" y="262.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<circle cx="917.85" cy="270" r="1.8" fill="#68edf1" stroke="none" stroke-width="1"/>
+</g></g>
+<rect x="910.45" y="280.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="910.45" y="298.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<g><title>2026-11-07: 6</title>
+<rect x="910.45" y="298.6" width="14.8" height="14.8" rx="3" fill="#19845b" stroke="none" />
+<g class="motion" opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.0000000;0.6770950;0.6830950;0.9510000;1.0000000" calcMode="linear" dur="24s" repeatCount="indefinite"/>
+<rect x="910.45" y="298.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<circle cx="917.85" cy="306" r="1.8" fill="#68edf1" stroke="none" stroke-width="1"/>
+</g></g>
+<rect x="929.72" y="190.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="929.72" y="208.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<g><title>2026-11-09: 2</title>
+<rect x="929.72" y="208.6" width="14.8" height="14.8" rx="3" fill="#13533f" stroke="none" />
+<g class="motion" opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.0000000;0.6984555;0.7044555;0.9510000;1.0000000" calcMode="linear" dur="24s" repeatCount="indefinite"/>
+<rect x="929.72" y="208.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<circle cx="937.12" cy="216" r="1.8" fill="#68edf1" stroke="none" stroke-width="1"/>
+</g></g>
+<rect x="929.72" y="226.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="929.72" y="244.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="929.72" y="262.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<g><title>2026-11-12: 3</title>
+<rect x="929.72" y="262.6" width="14.8" height="14.8" rx="3" fill="#13533f" stroke="none" />
+<g class="motion" opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.0000000;0.7109878;0.7169878;0.9510000;1.0000000" calcMode="linear" dur="24s" repeatCount="indefinite"/>
+<rect x="929.72" y="262.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<circle cx="937.12" cy="270" r="1.8" fill="#68edf1" stroke="none" stroke-width="1"/>
+</g></g>
+<rect x="929.72" y="280.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="929.72" y="298.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<g><title>2026-11-14: 2</title>
+<rect x="929.72" y="298.6" width="14.8" height="14.8" rx="3" fill="#13533f" stroke="none" />
+<g class="motion" opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.0000000;0.7193427;0.7253427;0.9510000;1.0000000" calcMode="linear" dur="24s" repeatCount="indefinite"/>
+<rect x="929.72" y="298.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<circle cx="937.12" cy="306" r="1.8" fill="#68edf1" stroke="none" stroke-width="1"/>
+</g></g>
+<rect x="948.98" y="190.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<g><title>2026-11-15: 2</title>
+<rect x="948.98" y="190.6" width="14.8" height="14.8" rx="3" fill="#13533f" stroke="none" />
+<g class="motion" opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.0000000;0.7448031;0.7508031;0.9510000;1.0000000" calcMode="linear" dur="24s" repeatCount="indefinite"/>
+<rect x="948.98" y="190.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<circle cx="956.38" cy="198" r="1.8" fill="#68edf1" stroke="none" stroke-width="1"/>
+</g></g>
+<rect x="948.98" y="208.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<g><title>2026-11-16: 3</title>
+<rect x="948.98" y="208.6" width="14.8" height="14.8" rx="3" fill="#13533f" stroke="none" />
+<g class="motion" opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.0000000;0.7489806;0.7549806;0.9510000;1.0000000" calcMode="linear" dur="24s" repeatCount="indefinite"/>
+<rect x="948.98" y="208.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<circle cx="956.38" cy="216" r="1.8" fill="#68edf1" stroke="none" stroke-width="1"/>
+</g></g>
+<rect x="948.98" y="226.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="948.98" y="244.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<g><title>2026-11-18: 10</title>
+<rect x="948.98" y="244.6" width="14.8" height="14.8" rx="3" fill="#2bc278" stroke="none" />
+<g class="motion" opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.0000000;0.7573354;0.7633354;0.9510000;1.0000000" calcMode="linear" dur="24s" repeatCount="indefinite"/>
+<rect x="948.98" y="244.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<circle cx="956.38" cy="252" r="1.8" fill="#68edf1" stroke="none" stroke-width="1"/>
+</g></g>
+<rect x="948.98" y="262.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="948.98" y="280.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="948.98" y="298.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="968.25" y="190.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="968.25" y="208.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<g><title>2026-11-23: 3</title>
+<rect x="968.25" y="208.6" width="14.8" height="14.8" rx="3" fill="#13533f" stroke="none" />
+<g class="motion" opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.0000000;0.7668119;0.7728119;0.9510000;1.0000000" calcMode="linear" dur="24s" repeatCount="indefinite"/>
+<rect x="968.25" y="208.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<circle cx="975.65" cy="216" r="1.8" fill="#68edf1" stroke="none" stroke-width="1"/>
+</g></g>
+<rect x="968.25" y="226.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<g><title>2026-11-24: 2</title>
+<rect x="968.25" y="226.6" width="14.8" height="14.8" rx="3" fill="#13533f" stroke="none" />
+<g class="motion" opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.0000000;0.7709893;0.7769893;0.9510000;1.0000000" calcMode="linear" dur="24s" repeatCount="indefinite"/>
+<rect x="968.25" y="226.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<circle cx="975.65" cy="234" r="1.8" fill="#68edf1" stroke="none" stroke-width="1"/>
+</g></g>
+<rect x="968.25" y="244.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="968.25" y="262.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="968.25" y="280.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="968.25" y="298.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="987.52" y="190.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="987.52" y="208.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="987.52" y="226.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="987.52" y="244.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="987.52" y="262.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="987.52" y="280.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="987.52" y="298.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="1006.79" y="190.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="1006.79" y="208.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="1006.79" y="226.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="1006.79" y="244.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="1006.79" y="262.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="1006.79" y="280.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="1006.79" y="298.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="1026.06" y="190.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="1026.06" y="208.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="1026.06" y="226.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<g><title>2026-12-15: 5</title>
+<rect x="1026.06" y="226.6" width="14.8" height="14.8" rx="3" fill="#19845b" stroke="none" />
+<g class="motion" opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.0000000;0.7844053;0.7904053;0.9510000;1.0000000" calcMode="linear" dur="24s" repeatCount="indefinite"/>
+<rect x="1026.06" y="226.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<circle cx="1033.46" cy="234" r="1.8" fill="#68edf1" stroke="none" stroke-width="1"/>
+</g></g>
+<rect x="1026.06" y="244.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<g><title>2026-12-16: 2</title>
+<rect x="1026.06" y="244.6" width="14.8" height="14.8" rx="3" fill="#13533f" stroke="none" />
+<g class="motion" opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.0000000;0.7885827;0.7945827;0.9510000;1.0000000" calcMode="linear" dur="24s" repeatCount="indefinite"/>
+<rect x="1026.06" y="244.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<circle cx="1033.46" cy="252" r="1.8" fill="#68edf1" stroke="none" stroke-width="1"/>
+</g></g>
+<rect x="1026.06" y="262.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="1026.06" y="280.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="1026.06" y="298.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="1045.33" y="190.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<g><title>2026-12-20: 2</title>
+<rect x="1045.33" y="190.6" width="14.8" height="14.8" rx="3" fill="#13533f" stroke="none" />
+<g class="motion" opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.0000000;0.8018890;0.8078890;0.9510000;1.0000000" calcMode="linear" dur="24s" repeatCount="indefinite"/>
+<rect x="1045.33" y="190.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<circle cx="1052.73" cy="198" r="1.8" fill="#68edf1" stroke="none" stroke-width="1"/>
+</g></g>
+<rect x="1045.33" y="208.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<rect x="1045.33" y="226.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<g><title>2026-12-22: 6</title>
+<rect x="1045.33" y="226.6" width="14.8" height="14.8" rx="3" fill="#19845b" stroke="none" />
+<g class="motion" opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.0000000;0.8102439;0.8162439;0.9510000;1.0000000" calcMode="linear" dur="24s" repeatCount="indefinite"/>
+<rect x="1045.33" y="226.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<circle cx="1052.73" cy="234" r="1.8" fill="#68edf1" stroke="none" stroke-width="1"/>
+</g></g>
+<rect x="1045.33" y="244.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<g><title>2026-12-23: 5</title>
+<rect x="1045.33" y="244.6" width="14.8" height="14.8" rx="3" fill="#19845b" stroke="none" />
+<g class="motion" opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.0000000;0.8144213;0.8204213;0.9510000;1.0000000" calcMode="linear" dur="24s" repeatCount="indefinite"/>
+<rect x="1045.33" y="244.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<circle cx="1052.73" cy="252" r="1.8" fill="#68edf1" stroke="none" stroke-width="1"/>
+</g></g>
+<rect x="1045.33" y="262.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<g><title>2026-12-24: 2</title>
+<rect x="1045.33" y="262.6" width="14.8" height="14.8" rx="3" fill="#13533f" stroke="none" />
+<g class="motion" opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.0000000;0.8185988;0.8245988;0.9510000;1.0000000" calcMode="linear" dur="24s" repeatCount="indefinite"/>
+<rect x="1045.33" y="262.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<circle cx="1052.73" cy="270" r="1.8" fill="#68edf1" stroke="none" stroke-width="1"/>
+</g></g>
+<rect x="1045.33" y="280.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<g><title>2026-12-25: 2</title>
+<rect x="1045.33" y="280.6" width="14.8" height="14.8" rx="3" fill="#13533f" stroke="none" />
+<g class="motion" opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.0000000;0.8227762;0.8287762;0.9510000;1.0000000" calcMode="linear" dur="24s" repeatCount="indefinite"/>
+<rect x="1045.33" y="280.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<circle cx="1052.73" cy="288" r="1.8" fill="#68edf1" stroke="none" stroke-width="1"/>
+</g></g>
+<rect x="1045.33" y="298.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<g><title>2026-12-26: 2</title>
+<rect x="1045.33" y="298.6" width="14.8" height="14.8" rx="3" fill="#13533f" stroke="none" />
+<g class="motion" opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.0000000;0.8269536;0.8329536;0.9510000;1.0000000" calcMode="linear" dur="24s" repeatCount="indefinite"/>
+<rect x="1045.33" y="298.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<circle cx="1052.73" cy="306" r="1.8" fill="#68edf1" stroke="none" stroke-width="1"/>
+</g></g>
+<rect x="1064.6" y="190.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<g><title>2026-12-27: 9</title>
+<rect x="1064.6" y="190.6" width="14.8" height="14.8" rx="3" fill="#2bc278" stroke="none" />
+<g class="motion" opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.0000000;0.8524141;0.8584141;0.9510000;1.0000000" calcMode="linear" dur="24s" repeatCount="indefinite"/>
+<rect x="1064.6" y="190.6" width="14.8" height="14.8" rx="3" fill="#15243a" stroke="none" />
+<circle cx="1072" cy="198" r="1.8" fill="#68edf1" stroke="none" stroke-width="1"/>
+</g></g>
+<g class="motion"><g transform="translate(58 131)"><animateTransform attributeName="transform" type="translate" values="58 131;58 131;147.08 131;147.08 131;166.35 131;281.96 131;281.96 131;320.5 131;455.38 131;493.92 131;532.46 131;551.73 131;648.08 131;648.08 131;667.35 131;667.35 131;686.62 131;686.62 131;686.62 131;705.88 131;705.88 131;705.88 131;725.15 131;725.15 131;725.15 131;725.15 131;725.15 131;725.15 131;744.42 131;744.42 131;744.42 131;744.42 131;763.69 131;763.69 131;763.69 131;763.69 131;763.69 131;782.96 131;782.96 131;782.96 131;802.23 131;802.23 131;821.5 131;821.5 131;840.77 131;840.77 131;860.04 131;860.04 131;879.31 131;879.31 131;879.31 131;898.58 131;898.58 131;898.58 131;898.58 131;917.85 131;917.85 131;917.85 131;917.85 131;937.12 131;937.12 131;937.12 131;956.38 131;956.38 131;956.38 131;975.65 131;975.65 131;1033.46 131;1033.46 131;1052.73 131;1052.73 131;1052.73 131;1052.73 131;1052.73 131;1052.73 131;1072 131;1077 131;1077 131" keyTimes="0.0000000;0.0400000;0.0622974;0.0664749;0.0919353;0.1187673;0.1229447;0.1383413;0.1707410;0.1861376;0.1960091;0.2004811;0.2228411;0.2270185;0.2483790;0.2734437;0.2948042;0.2989816;0.3073365;0.3134561;0.3218110;0.3259884;0.3514489;0.3556263;0.3598037;0.3639812;0.3681586;0.3723361;0.3936966;0.4062289;0.4145838;0.4187612;0.4401218;0.4442992;0.4484766;0.4526541;0.4568315;0.4701378;0.4826701;0.4868476;0.4929672;0.4971446;0.5226051;0.5267825;0.5440803;0.5482577;0.5655556;0.5697330;0.5758526;0.5842075;0.5883849;0.6056827;0.6098602;0.6223925;0.6265699;0.6520303;0.6562078;0.6687401;0.6770950;0.6984555;0.7109878;0.7193427;0.7448031;0.7489806;0.7573354;0.7668119;0.7709893;0.7844053;0.7885827;0.8018890;0.8102439;0.8144213;0.8185988;0.8227762;0.8269536;0.8524141;0.8650000;1.0000000" dur="24s" repeatCount="indefinite"/><path d="M-3 17H3L25 191H-25Z" fill="url(#beam)" opacity=".52"/><line x1="0" y1="16" x2="0" y2="121" stroke="#71ffe9" stroke-width="1.4"><animate attributeName="y2" values="121;121;157;175;67;67;85;139;175;121;139;139;139;157;67;175;85;103;139;121;157;175;67;85;103;121;139;157;67;121;157;175;85;103;121;139;157;103;157;175;157;175;67;85;157;175;103;121;103;139;157;85;103;157;175;67;85;139;175;85;139;175;67;85;121;85;103;103;121;67;103;121;139;157;175;67;121;121" keyTimes="0.0000000;0.0400000;0.0622974;0.0664749;0.0919353;0.1187673;0.1229447;0.1383413;0.1707410;0.1861376;0.1960091;0.2004811;0.2228411;0.2270185;0.2483790;0.2734437;0.2948042;0.2989816;0.3073365;0.3134561;0.3218110;0.3259884;0.3514489;0.3556263;0.3598037;0.3639812;0.3681586;0.3723361;0.3936966;0.4062289;0.4145838;0.4187612;0.4401218;0.4442992;0.4484766;0.4526541;0.4568315;0.4701378;0.4826701;0.4868476;0.4929672;0.4971446;0.5226051;0.5267825;0.5440803;0.5482577;0.5655556;0.5697330;0.5758526;0.5842075;0.5883849;0.6056827;0.6098602;0.6223925;0.6265699;0.6520303;0.6562078;0.6687401;0.6770950;0.6984555;0.7109878;0.7193427;0.7448031;0.7489806;0.7573354;0.7668119;0.7709893;0.7844053;0.7885827;0.8018890;0.8102439;0.8144213;0.8185988;0.8227762;0.8269536;0.8524141;0.8650000;1.0000000" calcMode="linear" dur="24s" repeatCount="indefinite"/></line><g transform="translate(0 121)"><animateTransform attributeName="transform" type="translate" values="0 121;0 121;0 157;0 175;0 67;0 67;0 85;0 139;0 175;0 121;0 139;0 139;0 139;0 157;0 67;0 175;0 85;0 103;0 139;0 121;0 157;0 175;0 67;0 85;0 103;0 121;0 139;0 157;0 67;0 121;0 157;0 175;0 85;0 103;0 121;0 139;0 157;0 103;0 157;0 175;0 157;0 175;0 67;0 85;0 157;0 175;0 103;0 121;0 103;0 139;0 157;0 85;0 103;0 157;0 175;0 67;0 85;0 139;0 175;0 85;0 139;0 175;0 67;0 85;0 121;0 85;0 103;0 103;0 121;0 67;0 103;0 121;0 139;0 157;0 175;0 67;0 121;0 121" keyTimes="0.0000000;0.0400000;0.0622974;0.0664749;0.0919353;0.1187673;0.1229447;0.1383413;0.1707410;0.1861376;0.1960091;0.2004811;0.2228411;0.2270185;0.2483790;0.2734437;0.2948042;0.2989816;0.3073365;0.3134561;0.3218110;0.3259884;0.3514489;0.3556263;0.3598037;0.3639812;0.3681586;0.3723361;0.3936966;0.4062289;0.4145838;0.4187612;0.4401218;0.4442992;0.4484766;0.4526541;0.4568315;0.4701378;0.4826701;0.4868476;0.4929672;0.4971446;0.5226051;0.5267825;0.5440803;0.5482577;0.5655556;0.5697330;0.5758526;0.5842075;0.5883849;0.6056827;0.6098602;0.6223925;0.6265699;0.6520303;0.6562078;0.6687401;0.6770950;0.6984555;0.7109878;0.7193427;0.7448031;0.7489806;0.7573354;0.7668119;0.7709893;0.7844053;0.7885827;0.8018890;0.8102439;0.8144213;0.8185988;0.8227762;0.8269536;0.8524141;0.8650000;1.0000000" dur="24s" repeatCount="indefinite"/><circle cx="0" cy="0" r="11" fill="none" stroke="#68edf1" stroke-width="2"/><circle cx="0" cy="0" r="3" fill="#f0f6ff" stroke="none" stroke-width="1"/></g><g><animateTransform attributeName="transform" type="translate" values="0 -3;0 3;0 -3" dur="1.8s" repeatCount="indefinite"/><path d="M-15 12l6 26 7-26M15 12L9 38 2 12" fill="url(#beam)"/>
+<path d="M0-18V-29M-12 7l-18-7-5-11M12 7l18-7 5-11" fill="none" stroke="#89b9df" stroke-width="4"/>
+<g fill="#5df7ec" stroke="#e6ffff"><circle cy="-30" r="3"/><circle cx="-35" cy="-12" r="3"/><circle cx="35" cy="-12" r="3"/></g>
+<path d="M-17 0Q-16 19-8 20H8Q16 19 17 0Z" fill="url(#metal)" stroke="#b7e7ff"/>
+<circle cy="11" r="6" fill="#0b2743"/><circle cy="11" r="3" fill="#72ffdc"/>
+<rect x="-21" y="-22" width="42" height="29" rx="11" fill="url(#metal)" stroke="#b8eeff" stroke-width="1.5"/>
+<rect x="-16" y="-17" width="32" height="19" rx="8" fill="#081833"/>
+<path d="M-8-10v5M8-10v5" stroke="#6afffb" stroke-width="4.2" stroke-linecap="round"/>
+<path d="M-2-5Q0-3 2-5" fill="none" stroke="#6afffb" stroke-width="1.4"/></g></g></g>
+<g class="still" transform="translate(1064 134)"><path d="M-15 12l6 26 7-26M15 12L9 38 2 12" fill="url(#beam)"/>
+<path d="M0-18V-29M-12 7l-18-7-5-11M12 7l18-7 5-11" fill="none" stroke="#89b9df" stroke-width="4"/>
+<g fill="#5df7ec" stroke="#e6ffff"><circle cy="-30" r="3"/><circle cx="-35" cy="-12" r="3"/><circle cx="35" cy="-12" r="3"/></g>
+<path d="M-17 0Q-16 19-8 20H8Q16 19 17 0Z" fill="url(#metal)" stroke="#b7e7ff"/>
+<circle cy="11" r="6" fill="#0b2743"/><circle cy="11" r="3" fill="#72ffdc"/>
+<rect x="-21" y="-22" width="42" height="29" rx="11" fill="url(#metal)" stroke="#b8eeff" stroke-width="1.5"/>
+<rect x="-16" y="-17" width="32" height="19" rx="8" fill="#081833"/>
+<path d="M-8-10v5M8-10v5" stroke="#6afffb" stroke-width="4.2" stroke-linecap="round"/>
+<path d="M-2-5Q0-3 2-5" fill="none" stroke="#6afffb" stroke-width="1.4"/></g>
+<rect x="28" y="375" width="1064" height="67" rx="12" fill="#0b1425" stroke="#233551" />
+<text x="48" y="400" fill="#9dafc9" font-family="Consolas, Liberation Mono, monospace" font-size="14" font-weight="600" text-anchor="start">CONTRIBUTIONS COLLECTED</text>
+<rect x="48" y="416" width="490" height="8" rx="4" fill="#202e48" stroke="none" />
+<g class="motion">
+<g opacity="1">
+<animate attributeName="opacity" values="1;0;0" keyTimes="0.0000000;0.0622974;1.0000000" calcMode="discrete" dur="24s" repeatCount="indefinite"/>
+<text x="536" y="401" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="end">0 / 284</text>
+<text x="575" y="416" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start">0%</text>
+<text x="675" y="415" fill="#f0f6ff" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="start">0 / 74 days</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0.0000000;0.0622974;0.0664749;1.0000000" calcMode="discrete" dur="24s" repeatCount="indefinite"/>
+<text x="536" y="401" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="end">2 / 284</text>
+<text x="575" y="416" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start">1%</text>
+<text x="675" y="415" fill="#f0f6ff" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="start">1 / 74 days</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0.0000000;0.0664749;0.0919353;1.0000000" calcMode="discrete" dur="24s" repeatCount="indefinite"/>
+<text x="536" y="401" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="end">7 / 284</text>
+<text x="575" y="416" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start">2%</text>
+<text x="675" y="415" fill="#f0f6ff" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="start">2 / 74 days</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0.0000000;0.0919353;0.1187673;1.0000000" calcMode="discrete" dur="24s" repeatCount="indefinite"/>
+<text x="536" y="401" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="end">9 / 284</text>
+<text x="575" y="416" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start">3%</text>
+<text x="675" y="415" fill="#f0f6ff" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="start">3 / 74 days</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0.0000000;0.1187673;0.1229447;1.0000000" calcMode="discrete" dur="24s" repeatCount="indefinite"/>
+<text x="536" y="401" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="end">10 / 284</text>
+<text x="575" y="416" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start">4%</text>
+<text x="675" y="415" fill="#f0f6ff" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="start">4 / 74 days</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0.0000000;0.1229447;0.1383413;1.0000000" calcMode="discrete" dur="24s" repeatCount="indefinite"/>
+<text x="536" y="401" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="end">12 / 284</text>
+<text x="575" y="416" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start">4%</text>
+<text x="675" y="415" fill="#f0f6ff" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="start">5 / 74 days</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0.0000000;0.1383413;0.1707410;1.0000000" calcMode="discrete" dur="24s" repeatCount="indefinite"/>
+<text x="536" y="401" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="end">18 / 284</text>
+<text x="575" y="416" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start">6%</text>
+<text x="675" y="415" fill="#f0f6ff" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="start">6 / 74 days</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0.0000000;0.1707410;0.1861376;1.0000000" calcMode="discrete" dur="24s" repeatCount="indefinite"/>
+<text x="536" y="401" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="end">19 / 284</text>
+<text x="575" y="416" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start">7%</text>
+<text x="675" y="415" fill="#f0f6ff" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="start">7 / 74 days</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0.0000000;0.1861376;0.1960091;1.0000000" calcMode="discrete" dur="24s" repeatCount="indefinite"/>
+<text x="536" y="401" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="end">20 / 284</text>
+<text x="575" y="416" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start">7%</text>
+<text x="675" y="415" fill="#f0f6ff" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="start">8 / 74 days</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0.0000000;0.1960091;0.2004811;1.0000000" calcMode="discrete" dur="24s" repeatCount="indefinite"/>
+<text x="536" y="401" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="end">29 / 284</text>
+<text x="575" y="416" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start">10%</text>
+<text x="675" y="415" fill="#f0f6ff" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="start">9 / 74 days</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0.0000000;0.2004811;0.2228411;1.0000000" calcMode="discrete" dur="24s" repeatCount="indefinite"/>
+<text x="536" y="401" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="end">30 / 284</text>
+<text x="575" y="416" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start">11%</text>
+<text x="675" y="415" fill="#f0f6ff" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="start">10 / 74 days</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0.0000000;0.2228411;0.2270185;1.0000000" calcMode="discrete" dur="24s" repeatCount="indefinite"/>
+<text x="536" y="401" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="end">31 / 284</text>
+<text x="575" y="416" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start">11%</text>
+<text x="675" y="415" fill="#f0f6ff" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="start">11 / 74 days</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0.0000000;0.2270185;0.2483790;1.0000000" calcMode="discrete" dur="24s" repeatCount="indefinite"/>
+<text x="536" y="401" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="end">36 / 284</text>
+<text x="575" y="416" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start">13%</text>
+<text x="675" y="415" fill="#f0f6ff" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="start">12 / 74 days</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0.0000000;0.2483790;0.2734437;1.0000000" calcMode="discrete" dur="24s" repeatCount="indefinite"/>
+<text x="536" y="401" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="end">38 / 284</text>
+<text x="575" y="416" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start">13%</text>
+<text x="675" y="415" fill="#f0f6ff" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="start">13 / 74 days</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0.0000000;0.2734437;0.2948042;1.0000000" calcMode="discrete" dur="24s" repeatCount="indefinite"/>
+<text x="536" y="401" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="end">40 / 284</text>
+<text x="575" y="416" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start">14%</text>
+<text x="675" y="415" fill="#f0f6ff" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="start">14 / 74 days</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0.0000000;0.2948042;0.2989816;1.0000000" calcMode="discrete" dur="24s" repeatCount="indefinite"/>
+<text x="536" y="401" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="end">49 / 284</text>
+<text x="575" y="416" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start">17%</text>
+<text x="675" y="415" fill="#f0f6ff" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="start">15 / 74 days</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0.0000000;0.2989816;0.3073365;1.0000000" calcMode="discrete" dur="24s" repeatCount="indefinite"/>
+<text x="536" y="401" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="end">52 / 284</text>
+<text x="575" y="416" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start">18%</text>
+<text x="675" y="415" fill="#f0f6ff" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="start">16 / 74 days</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0.0000000;0.3073365;0.3134561;1.0000000" calcMode="discrete" dur="24s" repeatCount="indefinite"/>
+<text x="536" y="401" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="end">54 / 284</text>
+<text x="575" y="416" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start">19%</text>
+<text x="675" y="415" fill="#f0f6ff" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="start">17 / 74 days</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0.0000000;0.3134561;0.3218110;1.0000000" calcMode="discrete" dur="24s" repeatCount="indefinite"/>
+<text x="536" y="401" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="end">56 / 284</text>
+<text x="575" y="416" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start">20%</text>
+<text x="675" y="415" fill="#f0f6ff" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="start">18 / 74 days</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0.0000000;0.3218110;0.3259884;1.0000000" calcMode="discrete" dur="24s" repeatCount="indefinite"/>
+<text x="536" y="401" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="end">66 / 284</text>
+<text x="575" y="416" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start">23%</text>
+<text x="675" y="415" fill="#f0f6ff" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="start">19 / 74 days</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0.0000000;0.3259884;0.3514489;1.0000000" calcMode="discrete" dur="24s" repeatCount="indefinite"/>
+<text x="536" y="401" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="end">71 / 284</text>
+<text x="575" y="416" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start">25%</text>
+<text x="675" y="415" fill="#f0f6ff" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="start">20 / 74 days</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0.0000000;0.3514489;0.3556263;1.0000000" calcMode="discrete" dur="24s" repeatCount="indefinite"/>
+<text x="536" y="401" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="end">80 / 284</text>
+<text x="575" y="416" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start">28%</text>
+<text x="675" y="415" fill="#f0f6ff" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="start">21 / 74 days</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0.0000000;0.3556263;0.3598037;1.0000000" calcMode="discrete" dur="24s" repeatCount="indefinite"/>
+<text x="536" y="401" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="end">81 / 284</text>
+<text x="575" y="416" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start">29%</text>
+<text x="675" y="415" fill="#f0f6ff" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="start">22 / 74 days</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0.0000000;0.3598037;0.3639812;1.0000000" calcMode="discrete" dur="24s" repeatCount="indefinite"/>
+<text x="536" y="401" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="end">84 / 284</text>
+<text x="575" y="416" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start">30%</text>
+<text x="675" y="415" fill="#f0f6ff" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="start">23 / 74 days</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0.0000000;0.3639812;0.3681586;1.0000000" calcMode="discrete" dur="24s" repeatCount="indefinite"/>
+<text x="536" y="401" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="end">87 / 284</text>
+<text x="575" y="416" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start">31%</text>
+<text x="675" y="415" fill="#f0f6ff" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="start">24 / 74 days</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0.0000000;0.3681586;0.3723361;1.0000000" calcMode="discrete" dur="24s" repeatCount="indefinite"/>
+<text x="536" y="401" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="end">88 / 284</text>
+<text x="575" y="416" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start">31%</text>
+<text x="675" y="415" fill="#f0f6ff" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="start">25 / 74 days</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0.0000000;0.3723361;0.3936966;1.0000000" calcMode="discrete" dur="24s" repeatCount="indefinite"/>
+<text x="536" y="401" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="end">89 / 284</text>
+<text x="575" y="416" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start">31%</text>
+<text x="675" y="415" fill="#f0f6ff" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="start">26 / 74 days</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0.0000000;0.3936966;0.4062289;1.0000000" calcMode="discrete" dur="24s" repeatCount="indefinite"/>
+<text x="536" y="401" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="end">93 / 284</text>
+<text x="575" y="416" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start">33%</text>
+<text x="675" y="415" fill="#f0f6ff" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="start">27 / 74 days</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0.0000000;0.4062289;0.4145838;1.0000000" calcMode="discrete" dur="24s" repeatCount="indefinite"/>
+<text x="536" y="401" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="end">97 / 284</text>
+<text x="575" y="416" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start">34%</text>
+<text x="675" y="415" fill="#f0f6ff" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="start">28 / 74 days</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0.0000000;0.4145838;0.4187612;1.0000000" calcMode="discrete" dur="24s" repeatCount="indefinite"/>
+<text x="536" y="401" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="end">109 / 284</text>
+<text x="575" y="416" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start">38%</text>
+<text x="675" y="415" fill="#f0f6ff" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="start">29 / 74 days</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0.0000000;0.4187612;0.4401218;1.0000000" calcMode="discrete" dur="24s" repeatCount="indefinite"/>
+<text x="536" y="401" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="end">113 / 284</text>
+<text x="575" y="416" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start">40%</text>
+<text x="675" y="415" fill="#f0f6ff" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="start">30 / 74 days</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0.0000000;0.4401218;0.4442992;1.0000000" calcMode="discrete" dur="24s" repeatCount="indefinite"/>
+<text x="536" y="401" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="end">124 / 284</text>
+<text x="575" y="416" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start">44%</text>
+<text x="675" y="415" fill="#f0f6ff" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="start">31 / 74 days</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0.0000000;0.4442992;0.4484766;1.0000000" calcMode="discrete" dur="24s" repeatCount="indefinite"/>
+<text x="536" y="401" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="end">125 / 284</text>
+<text x="575" y="416" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start">44%</text>
+<text x="675" y="415" fill="#f0f6ff" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="start">32 / 74 days</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0.0000000;0.4484766;0.4526541;1.0000000" calcMode="discrete" dur="24s" repeatCount="indefinite"/>
+<text x="536" y="401" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="end">131 / 284</text>
+<text x="575" y="416" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start">46%</text>
+<text x="675" y="415" fill="#f0f6ff" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="start">33 / 74 days</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0.0000000;0.4526541;0.4568315;1.0000000" calcMode="discrete" dur="24s" repeatCount="indefinite"/>
+<text x="536" y="401" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="end">133 / 284</text>
+<text x="575" y="416" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start">47%</text>
+<text x="675" y="415" fill="#f0f6ff" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="start">34 / 74 days</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0.0000000;0.4568315;0.4701378;1.0000000" calcMode="discrete" dur="24s" repeatCount="indefinite"/>
+<text x="536" y="401" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="end">135 / 284</text>
+<text x="575" y="416" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start">48%</text>
+<text x="675" y="415" fill="#f0f6ff" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="start">35 / 74 days</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0.0000000;0.4701378;0.4826701;1.0000000" calcMode="discrete" dur="24s" repeatCount="indefinite"/>
+<text x="536" y="401" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="end">140 / 284</text>
+<text x="575" y="416" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start">49%</text>
+<text x="675" y="415" fill="#f0f6ff" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="start">36 / 74 days</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0.0000000;0.4826701;0.4868476;1.0000000" calcMode="discrete" dur="24s" repeatCount="indefinite"/>
+<text x="536" y="401" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="end">143 / 284</text>
+<text x="575" y="416" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start">50%</text>
+<text x="675" y="415" fill="#f0f6ff" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="start">37 / 74 days</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0.0000000;0.4868476;0.4929672;1.0000000" calcMode="discrete" dur="24s" repeatCount="indefinite"/>
+<text x="536" y="401" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="end">147 / 284</text>
+<text x="575" y="416" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start">52%</text>
+<text x="675" y="415" fill="#f0f6ff" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="start">38 / 74 days</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0.0000000;0.4929672;0.4971446;1.0000000" calcMode="discrete" dur="24s" repeatCount="indefinite"/>
+<text x="536" y="401" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="end">149 / 284</text>
+<text x="575" y="416" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start">52%</text>
+<text x="675" y="415" fill="#f0f6ff" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="start">39 / 74 days</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0.0000000;0.4971446;0.5226051;1.0000000" calcMode="discrete" dur="24s" repeatCount="indefinite"/>
+<text x="536" y="401" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="end">151 / 284</text>
+<text x="575" y="416" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start">53%</text>
+<text x="675" y="415" fill="#f0f6ff" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="start">40 / 74 days</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0.0000000;0.5226051;0.5267825;1.0000000" calcMode="discrete" dur="24s" repeatCount="indefinite"/>
+<text x="536" y="401" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="end">152 / 284</text>
+<text x="575" y="416" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start">54%</text>
+<text x="675" y="415" fill="#f0f6ff" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="start">41 / 74 days</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0.0000000;0.5267825;0.5440803;1.0000000" calcMode="discrete" dur="24s" repeatCount="indefinite"/>
+<text x="536" y="401" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="end">158 / 284</text>
+<text x="575" y="416" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start">56%</text>
+<text x="675" y="415" fill="#f0f6ff" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="start">42 / 74 days</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0.0000000;0.5440803;0.5482577;1.0000000" calcMode="discrete" dur="24s" repeatCount="indefinite"/>
+<text x="536" y="401" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="end">159 / 284</text>
+<text x="575" y="416" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start">56%</text>
+<text x="675" y="415" fill="#f0f6ff" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="start">43 / 74 days</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0.0000000;0.5482577;0.5655556;1.0000000" calcMode="discrete" dur="24s" repeatCount="indefinite"/>
+<text x="536" y="401" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="end">161 / 284</text>
+<text x="575" y="416" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start">57%</text>
+<text x="675" y="415" fill="#f0f6ff" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="start">44 / 74 days</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0.0000000;0.5655556;0.5697330;1.0000000" calcMode="discrete" dur="24s" repeatCount="indefinite"/>
+<text x="536" y="401" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="end">168 / 284</text>
+<text x="575" y="416" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start">59%</text>
+<text x="675" y="415" fill="#f0f6ff" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="start">45 / 74 days</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0.0000000;0.5697330;0.5758526;1.0000000" calcMode="discrete" dur="24s" repeatCount="indefinite"/>
+<text x="536" y="401" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="end">169 / 284</text>
+<text x="575" y="416" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start">60%</text>
+<text x="675" y="415" fill="#f0f6ff" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="start">46 / 74 days</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0.0000000;0.5758526;0.5842075;1.0000000" calcMode="discrete" dur="24s" repeatCount="indefinite"/>
+<text x="536" y="401" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="end">183 / 284</text>
+<text x="575" y="416" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start">64%</text>
+<text x="675" y="415" fill="#f0f6ff" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="start">47 / 74 days</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0.0000000;0.5842075;0.5883849;1.0000000" calcMode="discrete" dur="24s" repeatCount="indefinite"/>
+<text x="536" y="401" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="end">185 / 284</text>
+<text x="575" y="416" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start">65%</text>
+<text x="675" y="415" fill="#f0f6ff" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="start">48 / 74 days</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0.0000000;0.5883849;0.6056827;1.0000000" calcMode="discrete" dur="24s" repeatCount="indefinite"/>
+<text x="536" y="401" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="end">189 / 284</text>
+<text x="575" y="416" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start">67%</text>
+<text x="675" y="415" fill="#f0f6ff" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="start">49 / 74 days</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0.0000000;0.6056827;0.6098602;1.0000000" calcMode="discrete" dur="24s" repeatCount="indefinite"/>
+<text x="536" y="401" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="end">191 / 284</text>
+<text x="575" y="416" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start">67%</text>
+<text x="675" y="415" fill="#f0f6ff" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="start">50 / 74 days</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0.0000000;0.6098602;0.6223925;1.0000000" calcMode="discrete" dur="24s" repeatCount="indefinite"/>
+<text x="536" y="401" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="end">196 / 284</text>
+<text x="575" y="416" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start">69%</text>
+<text x="675" y="415" fill="#f0f6ff" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="start">51 / 74 days</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0.0000000;0.6223925;0.6265699;1.0000000" calcMode="discrete" dur="24s" repeatCount="indefinite"/>
+<text x="536" y="401" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="end">197 / 284</text>
+<text x="575" y="416" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start">69%</text>
+<text x="675" y="415" fill="#f0f6ff" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="start">52 / 74 days</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0.0000000;0.6265699;0.6520303;1.0000000" calcMode="discrete" dur="24s" repeatCount="indefinite"/>
+<text x="536" y="401" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="end">207 / 284</text>
+<text x="575" y="416" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start">73%</text>
+<text x="675" y="415" fill="#f0f6ff" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="start">53 / 74 days</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0.0000000;0.6520303;0.6562078;1.0000000" calcMode="discrete" dur="24s" repeatCount="indefinite"/>
+<text x="536" y="401" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="end">213 / 284</text>
+<text x="575" y="416" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start">75%</text>
+<text x="675" y="415" fill="#f0f6ff" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="start">54 / 74 days</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0.0000000;0.6562078;0.6687401;1.0000000" calcMode="discrete" dur="24s" repeatCount="indefinite"/>
+<text x="536" y="401" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="end">214 / 284</text>
+<text x="575" y="416" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start">75%</text>
+<text x="675" y="415" fill="#f0f6ff" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="start">55 / 74 days</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0.0000000;0.6687401;0.6770950;1.0000000" calcMode="discrete" dur="24s" repeatCount="indefinite"/>
+<text x="536" y="401" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="end">216 / 284</text>
+<text x="575" y="416" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start">76%</text>
+<text x="675" y="415" fill="#f0f6ff" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="start">56 / 74 days</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0.0000000;0.6770950;0.6984555;1.0000000" calcMode="discrete" dur="24s" repeatCount="indefinite"/>
+<text x="536" y="401" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="end">222 / 284</text>
+<text x="575" y="416" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start">78%</text>
+<text x="675" y="415" fill="#f0f6ff" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="start">57 / 74 days</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0.0000000;0.6984555;0.7109878;1.0000000" calcMode="discrete" dur="24s" repeatCount="indefinite"/>
+<text x="536" y="401" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="end">224 / 284</text>
+<text x="575" y="416" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start">79%</text>
+<text x="675" y="415" fill="#f0f6ff" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="start">58 / 74 days</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0.0000000;0.7109878;0.7193427;1.0000000" calcMode="discrete" dur="24s" repeatCount="indefinite"/>
+<text x="536" y="401" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="end">227 / 284</text>
+<text x="575" y="416" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start">80%</text>
+<text x="675" y="415" fill="#f0f6ff" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="start">59 / 74 days</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0.0000000;0.7193427;0.7448031;1.0000000" calcMode="discrete" dur="24s" repeatCount="indefinite"/>
+<text x="536" y="401" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="end">229 / 284</text>
+<text x="575" y="416" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start">81%</text>
+<text x="675" y="415" fill="#f0f6ff" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="start">60 / 74 days</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0.0000000;0.7448031;0.7489806;1.0000000" calcMode="discrete" dur="24s" repeatCount="indefinite"/>
+<text x="536" y="401" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="end">231 / 284</text>
+<text x="575" y="416" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start">81%</text>
+<text x="675" y="415" fill="#f0f6ff" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="start">61 / 74 days</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0.0000000;0.7489806;0.7573354;1.0000000" calcMode="discrete" dur="24s" repeatCount="indefinite"/>
+<text x="536" y="401" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="end">234 / 284</text>
+<text x="575" y="416" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start">82%</text>
+<text x="675" y="415" fill="#f0f6ff" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="start">62 / 74 days</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0.0000000;0.7573354;0.7668119;1.0000000" calcMode="discrete" dur="24s" repeatCount="indefinite"/>
+<text x="536" y="401" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="end">244 / 284</text>
+<text x="575" y="416" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start">86%</text>
+<text x="675" y="415" fill="#f0f6ff" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="start">63 / 74 days</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0.0000000;0.7668119;0.7709893;1.0000000" calcMode="discrete" dur="24s" repeatCount="indefinite"/>
+<text x="536" y="401" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="end">247 / 284</text>
+<text x="575" y="416" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start">87%</text>
+<text x="675" y="415" fill="#f0f6ff" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="start">64 / 74 days</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0.0000000;0.7709893;0.7844053;1.0000000" calcMode="discrete" dur="24s" repeatCount="indefinite"/>
+<text x="536" y="401" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="end">249 / 284</text>
+<text x="575" y="416" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start">88%</text>
+<text x="675" y="415" fill="#f0f6ff" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="start">65 / 74 days</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0.0000000;0.7844053;0.7885827;1.0000000" calcMode="discrete" dur="24s" repeatCount="indefinite"/>
+<text x="536" y="401" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="end">254 / 284</text>
+<text x="575" y="416" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start">89%</text>
+<text x="675" y="415" fill="#f0f6ff" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="start">66 / 74 days</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0.0000000;0.7885827;0.8018890;1.0000000" calcMode="discrete" dur="24s" repeatCount="indefinite"/>
+<text x="536" y="401" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="end">256 / 284</text>
+<text x="575" y="416" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start">90%</text>
+<text x="675" y="415" fill="#f0f6ff" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="start">67 / 74 days</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0.0000000;0.8018890;0.8102439;1.0000000" calcMode="discrete" dur="24s" repeatCount="indefinite"/>
+<text x="536" y="401" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="end">258 / 284</text>
+<text x="575" y="416" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start">91%</text>
+<text x="675" y="415" fill="#f0f6ff" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="start">68 / 74 days</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0.0000000;0.8102439;0.8144213;1.0000000" calcMode="discrete" dur="24s" repeatCount="indefinite"/>
+<text x="536" y="401" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="end">264 / 284</text>
+<text x="575" y="416" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start">93%</text>
+<text x="675" y="415" fill="#f0f6ff" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="start">69 / 74 days</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0.0000000;0.8144213;0.8185988;1.0000000" calcMode="discrete" dur="24s" repeatCount="indefinite"/>
+<text x="536" y="401" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="end">269 / 284</text>
+<text x="575" y="416" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start">95%</text>
+<text x="675" y="415" fill="#f0f6ff" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="start">70 / 74 days</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0.0000000;0.8185988;0.8227762;1.0000000" calcMode="discrete" dur="24s" repeatCount="indefinite"/>
+<text x="536" y="401" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="end">271 / 284</text>
+<text x="575" y="416" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start">95%</text>
+<text x="675" y="415" fill="#f0f6ff" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="start">71 / 74 days</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0.0000000;0.8227762;0.8269536;1.0000000" calcMode="discrete" dur="24s" repeatCount="indefinite"/>
+<text x="536" y="401" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="end">273 / 284</text>
+<text x="575" y="416" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start">96%</text>
+<text x="675" y="415" fill="#f0f6ff" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="start">72 / 74 days</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0.0000000;0.8269536;0.8524141;1.0000000" calcMode="discrete" dur="24s" repeatCount="indefinite"/>
+<text x="536" y="401" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="end">275 / 284</text>
+<text x="575" y="416" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start">97%</text>
+<text x="675" y="415" fill="#f0f6ff" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="start">73 / 74 days</text>
+</g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;1" keyTimes="0.0000000;0.8524141;1.0000000" calcMode="discrete" dur="24s" repeatCount="indefinite"/>
+<text x="536" y="401" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="end">284 / 284</text>
+<text x="575" y="416" fill="#68edf1" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start">100%</text>
+<text x="675" y="415" fill="#f0f6ff" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="start">74 / 74 days</text>
+</g>
+<rect x="48" y="416" width="0" height="8" rx="4" fill="url(#stripe)">
+<animate attributeName="width" values="0;3.45;12.08;15.53;17.25;20.7;31.06;32.78;34.51;50.04;51.76;53.49;62.11;65.56;69.01;84.54;89.72;93.17;96.62;113.87;122.5;138.03;139.75;144.93;150.11;151.83;153.56;160.46;167.36;188.06;194.96;213.94;215.67;226.02;229.47;232.92;241.55;246.73;253.63;257.08;260.53;262.25;272.61;274.33;277.78;289.86;291.58;315.74;319.19;326.09;329.54;338.17;339.89;357.15;367.5;369.23;372.68;383.03;386.48;391.65;395.11;398.56;403.73;420.99;426.16;429.61;438.24;441.69;445.14;455.49;464.12;467.57;471.02;474.47;490;490" keyTimes="0.0000000;0.0622974;0.0664749;0.0919353;0.1187673;0.1229447;0.1383413;0.1707410;0.1861376;0.1960091;0.2004811;0.2228411;0.2270185;0.2483790;0.2734437;0.2948042;0.2989816;0.3073365;0.3134561;0.3218110;0.3259884;0.3514489;0.3556263;0.3598037;0.3639812;0.3681586;0.3723361;0.3936966;0.4062289;0.4145838;0.4187612;0.4401218;0.4442992;0.4484766;0.4526541;0.4568315;0.4701378;0.4826701;0.4868476;0.4929672;0.4971446;0.5226051;0.5267825;0.5440803;0.5482577;0.5655556;0.5697330;0.5758526;0.5842075;0.5883849;0.6056827;0.6098602;0.6223925;0.6265699;0.6520303;0.6562078;0.6687401;0.6770950;0.6984555;0.7109878;0.7193427;0.7448031;0.7489806;0.7573354;0.7668119;0.7709893;0.7844053;0.7885827;0.8018890;0.8102439;0.8144213;0.8185988;0.8227762;0.8269536;0.8524141;1.0000000" calcMode="discrete" dur="24s" repeatCount="indefinite"/>
+</rect>
+</g>
+<g class="still">
+<text x="536" y="399" fill="#f0f6ff" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="700" text-anchor="end">284</text>
+<rect x="48" y="416" width="490" height="8" rx="4" fill="#68edf1" stroke="none" />
+<text x="575" y="415" fill="#f0f6ff" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="start">74 active days</text>
+</g>
+<rect x="921" y="401" width="15" height="15" rx="3" fill="#15243a" stroke="none" />
+<rect x="940" y="401" width="15" height="15" rx="3" fill="#13533f" stroke="none" />
+<rect x="959" y="401" width="15" height="15" rx="3" fill="#19845b" stroke="none" />
+<rect x="978" y="401" width="15" height="15" rx="3" fill="#2bc278" stroke="none" />
+<rect x="997" y="401" width="15" height="15" rx="3" fill="#76f59f" stroke="none" />
+<text x="909" y="414" fill="#9dafc9" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="500" text-anchor="end">Less</text>
+<text x="1025" y="414" fill="#9dafc9" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="500" text-anchor="start">More</text>
+</svg>
