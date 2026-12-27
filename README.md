@@ -1,21 +1,50 @@
-# 💫 About Me:
-I'm a Computer Science Engineering student passionate about building practical solutions through code. I enjoy exploring Cloud Computing, Linux, and Software Development, while strengthening my problem-solving and technical skills.<br><br>☁️ Learning AWS, cloud infrastructure, and security<br><br>🐧 Practicing Linux, networking, and system administration<br><br>💻 Developing software and web applications<br><br>🛠️ Building projects that solve real-world problems<br><br>📚 Continuously learning through hands-on development
+![Siddhant Shinde · Cloud infrastructure, Linux and backend development](./assets/cloud.svg)
 
+I'm a third-year B.Tech Computer Science student at **MIT Academy of Engineering, Pune**. I build backend services with Java, study AWS permissions with Python and contribute to Linux documentation.
 
-## 🌐 Socials:
-[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:shindesiddhant415@gmail.com) 
+[LinkedIn](https://www.linkedin.com/in/siddhant-shinde-/) · [Email](mailto:shindesiddhant415@gmail.com) · [All repositories](https://github.com/shindesiddhant-415?tab=repositories)
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![AssemblyScript](https://img.shields.io/badge/assembly%20script-%23000000.svg?style=for-the-badge&logo=assemblyscript&logoColor=white) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=shindesiddhant-415&theme=nord&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=shindesiddhant-415&theme=nord&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=shindesiddhant-415&theme=nord&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+## Featured projects
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
+### [AWS IAM Security Framework](https://github.com/shindesiddhant-415/agentic-ai-aws-security)
+
+**Which resources can an AWS user reach?** This project maps users, roles and permissions as a graph to identify risky access paths and estimate the impact of a compromised account.
+
+`Python` `AWS IAM` `NetworkX`
+
+### [APAAR Verify](https://github.com/shindesiddhant-415/SIH-2026-PSS26263)
+
+**What happens when two colleges register the same student?** This prototype uses sample records to demonstrate duplicate enrolment checks, student verification and Excel reporting.
+
+`Java` `Spring Boot` `Angular` `Apache POI`
+
+## Open source
+
+<!-- Update the Wazuh status here if the pull request changes. -->
+
+- **[tldr-pages · #26271](https://github.com/tldr-pages/tldr/pull/26271)** · Merged  
+  I wrote and tested three `resolvectl status` examples for checking DNS settings on Linux, including how to look up an interface by name or index.
+- **[Wazuh · #11446](https://github.com/wazuh/wazuh-documentation/pull/11446)** · Open  
+  I proposed fixes to the MITRE ATT&CK dashboard instructions and screenshot captions, then built the documentation locally with Sphinx.
+
+## Engineering labs
+
+| Lab | What I tested |
+| --- | --- |
+| AWS | Load balancing across EC2 instances and CPU-based Auto Scaling. |
+| Linux | Static IP configuration, file system mounts and package repositories on RHEL. |
+| Networking | Routing between VLANs and DNS resolution on a simulated campus network. |
+
+## Tools I use
+
+- **Languages** · Python, Java, C++, Bash
+- **Backend and data** · Spring Boot, REST APIs, MySQL
+- **Infrastructure** · AWS, Ubuntu, Red Hat Enterprise Linux, Git
+
+## GitHub activity
+
+[Pull requests](https://github.com/search?q=author%3Ashindesiddhant-415+is%3Apr&type=pullrequests) · [Merged contributions](https://github.com/search?q=author%3Ashindesiddhant-415+is%3Apr+is%3Amerged+-user%3Ashindesiddhant-415&type=pullrequests)
 
 ---
-[![](https://komarev.com/ghpvc/?username=shindesiddhant-415&icon=0&color=1)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+Interested in working together on a cloud, Linux or backend project? [Get in touch](mailto:shindesiddhant415@gmail.com).
